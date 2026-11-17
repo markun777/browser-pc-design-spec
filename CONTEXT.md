@@ -29,3 +29,4 @@
 - 已修正 Figma 确认弹窗和跟随面板母版，并检查内容示例区 7 个双按钮实例。主要操作在取消左边，按钮组保持右对齐。
 - 指向型引导气泡和应用外桌面提醒分别沿用各自的交互顺序。跨文件需求稿里的组件更新和实例覆盖需在对应文件中检查。
 - 微软依据：[WinUI ContentDialog 按钮顺序](https://learn.microsoft.com/en-us/windows/apps/develop/ui/controls/dialogs-and-flyouts/dialogs)、[Win32 对话框提交按钮顺序与右对齐](https://learn.microsoft.com/en-us/windows/win32/uxguide/win-dialog-box)。
+- Windows 导入分支（`windows/spec-import`，`7add747`）的现状盘点显示，多数 OK 式对话框主按钮在组内左侧，`bookmark_add` 的主按钮在右。草案 §5.1 已提出主要操作在左，与本次更新一致。Q5 仍待确认该收藏气泡是否为场景例外。
