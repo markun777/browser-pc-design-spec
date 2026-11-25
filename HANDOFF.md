@@ -8,6 +8,7 @@
 - 单选列表的“辅助操作/预览按钮”在 HTML 中未呈现，需对照 Figma 2473:2725 确认是否补齐（新样式需用户确认）。
 - Figma 访问受阻：FIGMA_OAUTH_TOKEN 与 FIGMA_ACCESS_TOKEN 均返回 Token expired（REST 与 MCP 同受影响）。临时 frame 2706:2692 删除必须等用户重新授权 Figma 后执行，删除前确认子实例 2706:2693、2706:2909、2706:2915 无其他引用。
 - html/README.md 验收段与 CONTEXT.md「HTML 组件库」已同步本轮结论。output/、.playwright-cli/ 仍为临时产物不提交。
+- 已提交 2bd931b 并成功推送 origin/main（此前超时问题已消失，86bc688..2bd931b 全部上云）。
 
 ## 用户目标
 HTML 样式、图标与当前 Figma 完全一致。继续审查并修正，不能声称已全部完成。规范文件 UZ7lBn8owqLzarfDYM1j5Z，组件页1:2、图标页1:3。先读 README、AGENTS、CONTEXT、本文件。
