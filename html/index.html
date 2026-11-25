@@ -2,8 +2,10 @@
 <html lang="zh-CN" data-theme="light">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="assets/icon-2311-3085.svg" type="image/svg+xml"><title>浏览器 PC · HTML 组件规范</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<aside class="sidebar"><a class="brand" href="#overview">浏览器 PC 规范<span>HTML 组件库</span></a><nav id="navigation" aria-label="组件分类"></nav><a class="source-link" href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1-2" target="_blank" rel="noreferrer">打开 Figma 规范</a></aside>
-<main><header><div><p class="eyebrow">组件与应用</p><h1 id="page-title">规范概览</h1></div><button class="ds-button secondary small" id="theme-toggle" aria-pressed="false">切换深色</button></header><div id="content"></div></main>
+<header class="topbar"><a class="brand" href="#overview">浏览器 PC 规范<span class="badge">HTML 组件库</span></a><label class="site-search"><input id="search" type="search" placeholder="搜索组件…" aria-label="搜索组件"></label><button class="ds-button secondary small" id="theme-toggle" aria-pressed="false">切换深色</button></header>
+<aside class="sidebar"><nav id="navigation" aria-label="组件分类"></nav><a class="source-link" href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1-2" target="_blank" rel="noreferrer">打开 Figma 规范</a></aside>
+<main><div class="page-head"><p class="eyebrow">组件与应用</p><h1 id="page-title">规范概览</h1></div><div id="content"></div></main>
+<aside class="toc"><h3>On this page</h3><div id="toc-list"></div></aside>
 <dialog id="modal" class="modal"><div class="dialog-heading"><h2>确认操作</h2><button class="icon-button" data-close aria-label="关闭"></button></div><p>说明当前操作的影响，帮助用户作出决定。</p><div class="actions"><button class="ds-button primary" id="confirm">确定</button><button class="ds-button secondary" data-close>取消</button></div></dialog>
 <div id="live-toast" role="status" aria-live="polite"></div>
 <script type="module" src="app.js"></script>

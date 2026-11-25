@@ -7,7 +7,8 @@ const colorCollection = source.collections.find(c => c.name.includes('Browser Va
 const modes = Object.fromEntries(colorCollection.modes.map(m => [m.name.includes('Dark') ? 'dark' : 'light', m.modeId]));
 const root = document.documentElement;
 const content = document.querySelector('#content');
-const categories = [['overview','规范概览'],['buttons','按钮'],['forms','表单控件'],['menus','菜单与列表'],['settings','设置列表'],['feedback','反馈'],['dialogs','弹窗与浮层'],['composer','搜索与提问'],['browser','浏览器框架'],['icons','切图资源'],['colors','颜色变量']];
+const navGroups = [['概览',['overview','规范概览']],['组件',['buttons','按钮'],['forms','表单控件'],['menus','菜单与列表'],['settings','设置列表'],['feedback','反馈'],['dialogs','弹窗与浮层'],['composer','搜索与提问']],['应用',['browser','浏览器框架']],['资源',['icons','切图资源'],['colors','颜色变量']]];
+const categories = navGroups.flatMap(g => g.slice(1));
 const cssTokens = {
   'alpha-weak':'背景/半透明填充/弱透明底','alpha-reverse-strong':'背景/半透明填充/反向强','weak-hover':'交互/弱悬停','strong-selected':'交互/强选中','shadow-menu':'阴影/菜单/颜色','shadow-panel':'阴影/弹窗/颜色','shadow-toast':'阴影/悬停提示/颜色','surface-bg':'背景/表面背景', 'brand-tint-pressed':'主题色/蓝色描边与文字按钮按下', workspace:'背景/深层背景', surface:'背景/菜单、弹窗与工具栏', card:'背景/卡片与次要按钮',
   shallow:'背景/浅层背景', text:'文字·图标/主要', secondary:'文字·图标/次要', muted:'文字·图标/辅助',
@@ -51,7 +52,8 @@ function icon(name) { return '<span aria-hidden="true" class="icon" style="--ico
 function image(file, alt='') { return '<img class="asset" src="assets/'+file+'" alt="'+alt+'">'; }
 function button(label, appearance='primary', size='', extra='') { return '<button class="ds-button '+appearance+' '+size+'" '+extra+'>'+label+'</button>'; }
 function group(title, node, body, canvas=false) {
-  return '<section class="group"><div class="group-heading"><h2>'+title+'</h2><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'">Figma 来源</a></div><div class="stage'+(canvas?' canvas':'')+'">'+body+'</div></section>';
+  const id='g-'+[...title].map(c=>c.charCodeAt(0)).join('');
+  return '<section class="card" id="'+id+'"><div class="preview'+(canvas?' canvas':'')+'">'+body+'</div><div class="card-foot"><h2>'+title+'</h2><a target="_blank" rel="noreferrer" href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'">Figma ↗</a></div></section>';
 }
 function switchButton(on=true, disabled=false) {
   return '<button type="button" role="switch" aria-checked="'+on+'" aria-label="设置开关" class="switch" '+(disabled?'disabled':'')+'><img src="assets/icon-1915-'+(on?'5684':'5700')+'.svg" alt=""></button>';
@@ -146,8 +148,11 @@ function render() {
   const route=location.hash.slice(1)||'overview';
   const valid=pages[route]?route:'overview';
   document.querySelector('#page-title').textContent=categories.find(c=>c[0]===valid)[1];
-  document.querySelector('#navigation').innerHTML=categories.map(([key,title])=>'<a href="#'+key+'" '+(key===valid?'aria-current="page"':'')+'>'+title+'</a>').join('');
+  document.querySelector('#navigation').innerHTML=navGroups.map(([label,...items])=>'<p class="nav-label">'+label+'</p><div class="nav-items">'+items.map(([key,title])=>'<a href="#'+key+'" data-title="'+title+'" '+(key===valid?'aria-current="page"':'')+'>'+title+'</a>').join('')+'</div>').join('');
   content.innerHTML=pages[valid]();
+  document.querySelector('#toc-list').innerHTML=[...content.querySelectorAll('section.card')].map(s=>'<a href="#'+s.id+'" data-scroll="'+s.id+'">'+s.querySelector('h2').textContent+'</a>').join('');
+  document.querySelectorAll('#toc-list a').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.scroll).scrollIntoView({behavior:'smooth',block:'start'});});
+  applySearch();
   content.querySelectorAll('.check').forEach(label=>{if(label.textContent==='半选')label.querySelector('input').indeterminate=true;});
   content.querySelectorAll('.switch').forEach(button=>button.onclick=()=>{const on=button.getAttribute('aria-checked')!=='true';button.setAttribute('aria-checked',String(on));button.querySelector('img').src='assets/icon-1915-'+(on?'5684':'5700')+'.svg';});
   content.querySelectorAll('.segmented button').forEach(button=>button.onclick=()=>button.parentElement.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button))));
@@ -179,4 +184,14 @@ document.querySelector('#confirm').onclick=()=>{document.querySelector('#modal')
 document.addEventListener('pointerdown',e=>{document.querySelectorAll('.select-wrap').forEach(w=>{if(!w.contains(e.target)){w.querySelector('[role=listbox]').hidden=true;w.querySelector('.select-trigger').setAttribute('aria-expanded','false');}});});
 document.querySelector('#theme-toggle').onclick=()=>{theme=theme==='light'?'dark':'light';applyTheme();if(location.hash==='#colors')render();};
 window.addEventListener('hashchange',render);
+document.querySelector('#search').addEventListener('input',applySearch);
+function applySearch() {
+  const q=document.querySelector('#search').value.trim().toLowerCase();
+  document.querySelectorAll('#navigation .nav-items').forEach(items=>{
+    let shown=0;
+    items.querySelectorAll('a').forEach(a=>{const hit=!q||a.textContent.toLowerCase().includes(q);a.hidden=!hit;if(hit)shown++;});
+    items.previousElementSibling.hidden=!!q||!shown;
+    items.hidden=!!q&&!shown;
+  });
+}
 applyTheme();render();
