@@ -1,5 +1,14 @@
 # HTML 组件库复核交接 · 2026-11-25
 
+## 本轮续查（2026-11-25 第二次交接）
+- results.txt 完整：22 路由组合 + 选择器/开关/弹窗交互全部通过，无页面错误，360px 弹窗实测 360×144。
+- 预览服务曾中断，已用 `python3 -m http.server 8828 --directory html` 重启。
+- 补拍并逐张人工查看 settings/browser/icons/colors 两主题截图（此前缺失）。注意：`?check=` 参数不生效，主题实际由 localStorage `pc-spec-theme` 决定；脚本已改为 setItem+reload，并在截图前校验 data-theme，防止浅色误存为深色文件。
+- 深色验收结论：状态切图经遮罩+currentColor 随主题（深色框架截图图标为浅色）；复选/开关/单选选中蓝、按钮前景、描边实底 #2C2C2E、Toast 中性底、页签栏 #18181B／活动表面 #2C2C2E、字体、弹窗阴影均符合。切图资源页直接展示原始 SVG，黑色填充单色文件深色下偏暗属预期。
+- 单选列表的“辅助操作/预览按钮”在 HTML 中未呈现，需对照 Figma 2473:2725 确认是否补齐（新样式需用户确认）。
+- Figma 访问受阻：FIGMA_OAUTH_TOKEN 与 FIGMA_ACCESS_TOKEN 均返回 Token expired（REST 与 MCP 同受影响）。临时 frame 2706:2692 删除必须等用户重新授权 Figma 后执行，删除前确认子实例 2706:2693、2706:2909、2706:2915 无其他引用。
+- html/README.md 验收段与 CONTEXT.md「HTML 组件库」已同步本轮结论。output/、.playwright-cli/ 仍为临时产物不提交。
+
 ## 用户目标
 HTML 样式、图标与当前 Figma 完全一致。继续审查并修正，不能声称已全部完成。规范文件 UZ7lBn8owqLzarfDYM1j5Z，组件页1:2、图标页1:3。先读 README、AGENTS、CONTEXT、本文件。
 
