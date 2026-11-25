@@ -1,0 +1,29 @@
+# HTML 组件库复核交接 · 2026-11-25
+
+## 用户目标
+HTML 样式、图标与当前 Figma 完全一致。继续审查并修正，不能声称已全部完成。规范文件 UZ7lBn8owqLzarfDYM1j5Z，组件页1:2、图标页1:3。先读 README、AGENTS、CONTEXT、本文件。
+
+## 已完成
+- 首版 HTML 在 html/，本地提交7b55ebc；此前 GitHub 两次连接超时，尚未上传。
+- 本轮修正工具栏缺失图标、问AI专用按钮、空心收藏星、常驻页签、窗口辅助图标、六个书签项，均用 Figma 原始 SVG。
+- 修正按钮实际宽度（取消占位边框）、小按钮11px/左右10px、复选框20热区内16图形、开关40×24热区（切图阴影高26）、分段124×32、Toast40高/图文4间距、弹窗留白/阴影、设置行48/64高、输入区880×114结构。
+- 下拉改为规范菜单，支持键盘、选择与关闭。新增原始资源与来源清单 review-icons.json、feedback-icons.json。
+- 用户已确认 Toast 中性底＋状态图标；本机汉仪旗黑＋系统字体回退。字体本机实际PostScript名HYQiHei_60S、HYQiHei_70S，CSS已修正。
+- 用户明确批准修复Figma两处绑定：工具栏2015:3521、书签栏2015:3617改为背景/浏览器框架/活动表面；单选列表2473:2709与2473:2715的背景、描边、标题、说明改为现有变量。已执行，未新增变量。
+
+## 尚未完成／必须继续
+1. 当前修改尚需全面截图与交互验收，特别检查两主题状态切图（静态浅色SVG在深色下可能未跟随主题蓝）、单选列表预览按钮、字体与阴影精度。
+2. Figma存在临时深色检查frame 2706:2692，子实例2706:2693、2706:2909、2706:2915。检查完成必须删除临时frame。没有改原组件主题。
+3. 导出深色控件失败原因已明确：实例放y500，父frame高400且裁切，导致无可见图层。失败原子回滚。下一位放可见区域或临时关闭裁切后导出，再清理。不能把失败当成已导出。
+4. 截图工具get_screenshot返回JSON image_url而非image块，需按返回说明下载再看；之前深色截图未实际查看。
+5. 本轮截图 output/review/*-light.png、*-dark.png 已生成。最后检查脚本/tmp/pc-spec-review-run.js：第一轮完成22路由、选择器/开关/弹窗操作后因require不可用未保存结果；已改return结果重跑，核对output/review/results.txt是否完整。不要误报通过。
+6. CUA连接两次超时，MCP Playwright提示现有profile占用。已通过独立 Playwright CLI 浏览器完成截图：node /Users/markun/.npm/_npx/9833c18b2d85bc59/node_modules/playwright-core/lib/tools/cli-client/cli.js -s=pc-spec-review ... 。该命令需要缓存目录权限；已获自动审核通过。npm wrapper缓存权限有问题，不要改用户缓存权限。
+7. HTTP预览端口8828，若中断后没运行则从仓库运行 python3 -m http.server 8828 --directory html 。用户预览 http://localhost:8828/。
+8. HTML README仍有原生select旧描述和首版验收范围，需要更新。完善验证报告、同步CONTEXT，检查git diff后提交和推送；GitHub网络此前不通。本轮未推送。
+9. .playwright-cli/ 与 output/ 是临时验证产物，不全部提交；交接文档可保留关键结果。避免包含临时FigmaURL或凭证。
+
+## Figma工具
+使用mcp__codex_apps__figma_*（旧mcp__figma曾无权限）。当前sessionId 710bb792-90c3-4f21-9d7d-748d39387fae。use_figma前读figma-use技能；get_design_context带skillNames figma-design-to-code。所有变更返回受影响节点ID。
+
+## 边界
+只复用现有规范；缺口先让用户确认。原AI演示站未修改。本轮不能宣称完全一致，需完成上述验证。
