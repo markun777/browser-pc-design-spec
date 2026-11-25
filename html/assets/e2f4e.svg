@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="5.79666" height="3.76485" viewBox="0 0 5.79666 3.76485" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Polygon 33">
+<use xlink:href="#stroke0_0_1132" fill="#18181B"/>
+<mask id="stroke1_0_1132" fill="white">
+<use xlink:href="#stroke0_0_1132"/>
+</mask>
+<path d="M3.27976 0.173932L5.67192 2.92842C5.95594 3.25545 5.72365 3.76485 5.2905 3.76485H0.506162C0.073015 3.76485 -0.159275 3.25545 0.124742 2.92842L2.51692 0.173931C2.71832 -0.0579772 3.07835 -0.0579771 3.27976 0.173932Z" stroke-width="2.82902" stroke-linejoin="round" stroke="#18181B" mask="url(#stroke1_0_1132)"/>
+</g>
+<defs>
+<path id="stroke0_0_1132" d="M5.67192 2.92842L3.27976 0.173932C3.07835 -0.0579771 2.71832 -0.0579772 2.51692 0.173931L0.124742 2.92842C-0.159275 3.25545 0.073015 3.76485 0.506162 3.76485H5.2905C5.72365 3.76485 5.95594 3.25545 5.67192 2.92842Z"/>
+</defs>
+</svg>

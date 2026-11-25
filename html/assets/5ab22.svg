@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id=".icon/toast/&#230;&#136;&#144;&#229;&#138;&#159;" clip-path="url(#clip0_0_70)">
+<path id="Union" d="M8 0C5.79103 0 3.79027 0.896044 2.34315 2.34314C0.896051 3.79026 0 5.79103 0 8C0 10.209 0.896043 12.2097 2.34314 13.6568C3.79026 15.1039 5.79103 16 8 16C10.209 16 12.2097 15.1039 13.6568 13.6568C15.1039 12.2097 16 10.209 16 8C16 5.79103 15.1039 3.79027 13.6568 2.34315C12.2097 0.896047 10.209 0 8 0Z" fill="#23C939"/>
+<path id="Vector" d="M5 8L7 10L11 6" stroke-width="0.888889" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_70">
+<rect width="16" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
