@@ -16,10 +16,10 @@ HTML 样式、图标与当前 Figma 完全一致。继续审查并修正，不�
 2. Figma存在临时深色检查frame 2706:2692，子实例2706:2693、2706:2909、2706:2915。检查完成必须删除临时frame。没有改原组件主题。
 3. 导出深色控件失败原因已明确：实例放y500，父frame高400且裁切，导致无可见图层。失败原子回滚。下一位放可见区域或临时关闭裁切后导出，再清理。不能把失败当成已导出。
 4. 截图工具get_screenshot返回JSON image_url而非image块，需按返回说明下载再看；之前深色截图未实际查看。
-5. 本轮截图 output/review/*-light.png、*-dark.png 已生成。最后检查脚本/tmp/pc-spec-review-run.js：第一轮完成22路由、选择器/开关/弹窗操作后因require不可用未保存结果；已改return结果重跑，核对output/review/results.txt是否完整。不要误报通过。
+5. 本轮截图 output/review/*-light.png、*-dark.png 已生成。最后检查脚本/tmp/pc-spec-review-run.js：第一轮完成22路由、选择器/开关/弹窗操作后因require不可用未保存结果；已改return结果重跑，已核对 output/review/results.txt 完整：22个页面主题组合、errors为空、badImages全部为空；选择器及开关检查未抛错，弹窗360×144。截图尚未全部人工对照，不能认定视觉一致。
 6. CUA连接两次超时，MCP Playwright提示现有profile占用。已通过独立 Playwright CLI 浏览器完成截图：node /Users/markun/.npm/_npx/9833c18b2d85bc59/node_modules/playwright-core/lib/tools/cli-client/cli.js -s=pc-spec-review ... 。该命令需要缓存目录权限；已获自动审核通过。npm wrapper缓存权限有问题，不要改用户缓存权限。
 7. HTTP预览端口8828，若中断后没运行则从仓库运行 python3 -m http.server 8828 --directory html 。用户预览 http://localhost:8828/。
-8. HTML README仍有原生select旧描述和首版验收范围，需要更新。完善验证报告、同步CONTEXT，检查git diff后提交和推送；GitHub网络此前不通。本轮未推送。
+8. HTML README、README入口、AGENTS间距规则和CONTEXT已更新。GitHub此前超时，本次fetch返回403，远端最新状态仍未核实，尚未推送。完成剩余视觉复核后再交付。
 9. .playwright-cli/ 与 output/ 是临时验证产物，不全部提交；交接文档可保留关键结果。避免包含临时FigmaURL或凭证。
 
 ## Figma工具
