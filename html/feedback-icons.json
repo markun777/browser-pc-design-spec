@@ -4,34 +4,34 @@
     "name": ".icon/toast/成功",
     "w": 16,
     "h": 16,
-    "file": "icon-1985-26027.svg"
+    "file": "icon-toast-成功.svg"
   },
   {
     "node": "1985:26032",
     "name": "icon/toast/信息提示",
     "w": 16,
     "h": 16,
-    "file": "icon-1985-26032.svg"
+    "file": "icon-toast-信息提示.svg"
   },
   {
     "node": "1985:26042",
     "name": "icon/toast/警告",
     "w": 16,
     "h": 16,
-    "file": "icon-1985-26042.svg"
+    "file": "icon-toast-警告.svg"
   },
   {
     "node": "1985:26047",
     "name": ".icon/toast/危险",
     "w": 16,
     "h": 16,
-    "file": "icon-1985-26047.svg"
+    "file": "icon-toast-危险.svg"
   },
   {
     "node": "2145:7021",
     "name": "发送按钮",
     "w": 31.999998092651367,
     "h": 31.999998092651367,
-    "file": "icon-2145-7021.svg"
+    "file": "发送按钮.svg"
   }
 ]

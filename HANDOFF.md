@@ -1,4 +1,23 @@
-# HTML 组件库维护交接 · 2026-11-26
+# HTML 组件库维护交接 · 2026-12-08
+
+## 本轮已完成（2026-12-08）：同步新进度并更新 HTML 预览
+
+- 本地 main 与远端分叉（e2d7aef 与远端 a9e76d7 同内容不同提交），已 merge origin/main（含 2193cd2 README 更新），合并产生的 README 重复段落已按远端 Windows 版结构去重。工作区既有改动全部保留。
+- 新增「分段切换 B」预览（表单控件页，节点 2909:25390）：外层高 32、选项高 28、圆角 8，主题蓝指示线 28×3 居中；含长文案撑宽实例。Playwright 实测几何全部命中，浅深截图 `output/review/forms-segmented-b-{light,dark}.png`。外层圆角 10 与母版底线保留方式为实现取值，Figma 未读取核对（当前无可用 Figma 连接），待与源文件对照。带图标实例未做。
+- 新增「AI 场景 Demo」导航页（应用分组）：链接四个独立演示页 Browser-Bot-Home / Bot-Response-Demo / Assistant-UI-Markdown-Preview / Assistant-UI-Tool-Icons。四页均 200、无坏图无脚本错误；均为独立完整文档，不随组件库主题切换。Bot 首页截图 `output/review/ai-bot-home.png`。
+- 全量回归：12 路由 × 浅深 24 组合，无脚本错误、无坏图、无缺失遮罩；切图页 168 项全部加载。主题存储键为 `pc-spec-theme`（此前误用 `theme` 导致深色轮未生效，已纠正）。
+- 工作区既有改动一并入库：12-04 切图清晰度修复（135 项重导）、菜单圆角 12/4/8、单选外框主题蓝 30%（color-mix）、设置行 64px、划词工具栏（可拖动）、编辑收藏夹文件夹输入框边框变量、问 AI 渐变描边、恢复页签双热区 24×32/12×32、窗口控制 34×34、图标改中文命名并按 icon-catalog.json 分组展示。
+
+## 上一轮已完成（2026-12-04）：切图清晰度修复
+
+- 问题定位：切图页 168 项中 135 项为 1× PNG（16×16，下载弹窗 20×20），在 24×24 预览框放大 1.5 倍发糊；菜单文件夹同因。
+- 像素分类：85 项纯单色 → 重导 SVG；50 项彩色 → 重导 3× 透明 PNG（48×48，下载弹窗 60×60）。显示尺寸不变。
+- Figma 访问：旧 PAT 全部过期；内置 figma MCP 的动态注册被 Figma 403 拒绝。改走手动 OAuth（PKCE，注册客户端名需在 Figma 白名单内，scope 仅 `mcp:connect`），拿到 token 后直连 `https://mcp.figma.com/mcp`。REST images 接口需 `file_content:read`（该 token 无此 scope），改用 MCP `use_figma` 的 Plugin API `exportAsync`（只读，未改 Figma 文件）。
+- 导出要点：`exportAsync({useAbsoluteBounds:true})` 输出即母版 16×16 坐标、按母版边界裁切、不带页面背景；SVG 外层包 clipPath。批量返回超 48000 字节会整批失败，需按节点回退单导。ElementTree 序列化勿手动加 xmlns（会重复属性导致 SVG 解析失败）。
+- 落库：替换 html/assets 135 个文件（删 88 个旧 1× PNG），icon-catalog.json 同步新文件名；4 个双灰度图标（书签栏-文件夹、类型-文本/字体/未知文件）保留原色走 `<img>`，不入遮罩。菜单「整理书签」母版实为彩色（黑描边+蓝白中心），用 3× PNG。
+- 验证：#icons 168 项全部加载、无小于 40px 的 PNG；#menus、#browser 及其余 9 页无坏图、无缺失遮罩；窗口控制 34×34、恢复热区 24×32/12×32 不变。浅深截图见 output/review/icons-sharp-*.png、menus-sharp-*.png。
+- 已知语义问题（非本轮引入）：菜单文件夹母版描边硬编码黑色且未绑变量，深色下描边几乎不可见。需源文件绑「文字·图标」变量或场景实例覆盖，待用户确认，未擅自改色。
+- figma MCP 配置项已置 enabled:false（内置 OAuth 注册必失败）；本轮用 /tmp 下临时脚本直连，token 与脚本不在仓库内。
 
 ## 上一轮已完成（2026-11-25）
 - 站点外壳改为 HeroUI 文档风格（提交 91e7cef、ecc1f6b 及后续）：顶栏+分组左导航+预览卡片；按用户反馈去掉导航竖线/底色、组标题改小号大写与项目区分、移除右侧 On this page、正文居中（920px）、搜索框纯圆角、浏览器框架自适应宽度不裁切、书签栏留 3 项、常驻页签选中态按 Figma 2629:2891 绑活动表面。

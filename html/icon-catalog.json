@@ -1,0 +1,1016 @@
+[
+  {
+    "category": "通用操作",
+    "name": "关闭",
+    "node": "2282:3035",
+    "file": "通用操作-关闭.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "下拉箭头",
+    "node": "2282:2999",
+    "file": "通用操作-下拉箭头.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "右向尖括号",
+    "node": "2210:2432",
+    "file": "通用操作-右向尖括号.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "全屏",
+    "node": "2272:2885",
+    "file": "通用操作-全屏.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "在新窗口打开",
+    "node": "2283:3108",
+    "file": "通用操作-在新窗口打开.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "右箭头",
+    "node": "2283:3226",
+    "file": "通用操作-右箭头.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "暂停",
+    "node": "2272:2912",
+    "file": "通用操作-暂停.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "分享",
+    "node": "2283:3164",
+    "file": "通用操作-分享.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "播放",
+    "node": "2272:2907",
+    "file": "通用操作-播放.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "缩小",
+    "node": "2283:3176",
+    "file": "通用操作-缩小.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "放大",
+    "node": "2283:3170",
+    "file": "通用操作-放大.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "复制",
+    "node": "2272:2881",
+    "file": "通用操作-复制.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "下向尖括号",
+    "node": "2311:3372",
+    "file": "通用操作-下向尖括号.svg"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "联想浏览器",
+    "node": "2311:3085",
+    "file": "new-tab.png"
+  },
+  {
+    "category": "通用操作",
+    "name": "切换侧边栏",
+    "node": "2272:2890",
+    "file": "通用操作-切换侧边栏.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "移除",
+    "node": "2210:2444",
+    "file": "通用操作-移除.png"
+  },
+  {
+    "category": "通用操作",
+    "name": "添加",
+    "node": "2210:2439",
+    "file": "通用操作-添加.png"
+  },
+  {
+    "category": "反馈",
+    "name": "成功",
+    "node": "2311:3029",
+    "file": "反馈-成功.png"
+  },
+  {
+    "category": "通用操作",
+    "name": "未选",
+    "node": "2210:2426",
+    "file": "通用操作-未选.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "勾选",
+    "node": "2210:2429",
+    "file": "通用操作-勾选.svg"
+  },
+  {
+    "category": "反馈",
+    "name": "信息提示",
+    "node": "2311:3042",
+    "file": "反馈-信息提示.png"
+  },
+  {
+    "category": "通用操作",
+    "name": "多选选中",
+    "node": "2210:2435",
+    "file": "通用操作-多选选中.png"
+  },
+  {
+    "category": "反馈",
+    "name": "警告",
+    "node": "2311:3051",
+    "file": "反馈-警告.png"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "天禧",
+    "node": "2311:3369",
+    "file": "品牌与站点-天禧.png"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "翻译插件",
+    "node": "2312:3393",
+    "file": "品牌与站点-翻译插件.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "更多",
+    "node": "2282:2919",
+    "file": "通用操作-更多.svg"
+  },
+  {
+    "category": "通用操作",
+    "name": "链接",
+    "node": "2651:2767",
+    "file": "menu-link.svg"
+  },
+  {
+    "category": "书签栏",
+    "name": "手机书签（星标）",
+    "node": "2026:3766",
+    "file": "书签栏-手机书签（星标）.svg"
+  },
+  {
+    "category": "书签栏",
+    "name": "未命名文件夹",
+    "node": "2026:3770",
+    "file": "书签栏-未命名文件夹.svg"
+  },
+  {
+    "category": "书签栏",
+    "name": "手机书签（设备）",
+    "node": "2286:3211",
+    "file": "书签栏-手机书签（设备）.svg"
+  },
+  {
+    "category": "书签操作",
+    "name": "登录同步书签",
+    "node": "2411:2703",
+    "file": "书签操作-登录同步书签.svg"
+  },
+  {
+    "category": "书签操作",
+    "name": "添加书签",
+    "node": "2411:2707",
+    "file": "书签操作-添加书签.svg"
+  },
+  {
+    "category": "书签栏",
+    "name": "文件夹",
+    "node": "2286:3307",
+    "file": "书签栏-文件夹.svg"
+  },
+  {
+    "category": "书签操作",
+    "name": "整理书签",
+    "node": "2411:2710",
+    "file": "书签操作-整理书签.png"
+  },
+  {
+    "category": "通用操作",
+    "name": "图钉",
+    "node": "2361:2667",
+    "file": "通用操作-图钉.svg"
+  },
+  {
+    "category": "书签栏",
+    "name": "打开文件夹",
+    "node": "2283:3182",
+    "file": "书签栏-打开文件夹.png"
+  },
+  {
+    "category": "书签操作",
+    "name": "展示",
+    "node": "2551:2812",
+    "file": "书签操作-展示.svg"
+  },
+  {
+    "category": "输入区图标",
+    "name": "搜狗",
+    "node": "2146:6552",
+    "file": "输入区图标-搜狗.png"
+  },
+  {
+    "category": "书签操作",
+    "name": "导入书签",
+    "node": "2411:2722",
+    "file": "书签操作-导入书签.svg"
+  },
+  {
+    "category": "书签操作",
+    "name": "书签栏样式",
+    "node": "2411:2727",
+    "file": "书签操作-书签栏样式.svg"
+  },
+  {
+    "category": "输入区图标",
+    "name": "百度",
+    "node": "2146:6495",
+    "file": "输入区图标-百度.png"
+  },
+  {
+    "category": "书签操作",
+    "name": "不展示",
+    "node": "2551:2827",
+    "file": "书签操作-不展示.svg"
+  },
+  {
+    "category": "输入区图标",
+    "name": "联想商城",
+    "node": "2146:6760",
+    "file": "输入区图标-联想商城.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "Medium",
+    "node": "2146:6722",
+    "file": "输入区图标-Medium.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "必应",
+    "node": "2146:6603",
+    "file": "输入区图标-必应.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "behance",
+    "node": "2146:6780",
+    "file": "输入区图标-behance.png",
+    "aliases": [
+      {
+        "node": "2185:4960",
+        "name": "类型=网站"
+      }
+    ]
+  },
+  {
+    "category": "输入区图标",
+    "name": "豆包",
+    "node": "2146:6907",
+    "file": "输入区图标-豆包.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "淘宝",
+    "node": "2146:6929",
+    "file": "输入区图标-淘宝.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "今日头条",
+    "node": "2146:6986",
+    "file": "输入区图标-今日头条.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "亚马逊",
+    "node": "2273:2749",
+    "file": "品牌与站点图标-亚马逊.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "神马",
+    "node": "2273:2741",
+    "file": "品牌与站点图标-神马.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "抖音",
+    "node": "2273:2781",
+    "file": "品牌与站点图标-抖音.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "京东",
+    "node": "2146:7049",
+    "file": "输入区图标-京东.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "360",
+    "node": "2273:2775",
+    "file": "品牌与站点图标-360.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "谷歌",
+    "node": "2273:2779",
+    "file": "品牌与站点图标-谷歌.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "乐商店",
+    "node": "2273:2757",
+    "file": "品牌与站点图标-乐商店.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "宜搜",
+    "node": "2273:2777",
+    "file": "品牌与站点图标-宜搜.png"
+  },
+  {
+    "category": "输入区图标",
+    "name": "B站",
+    "node": "2146:7102",
+    "file": "输入区图标-B站.svg"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "小红书",
+    "node": "2273:2771",
+    "file": "品牌与站点图标-小红书.png"
+  },
+  {
+    "category": "品牌与站点图标",
+    "name": "天猫",
+    "node": "2273:2773",
+    "file": "品牌与站点图标-天猫.png"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "Dribbble",
+    "node": "2026:3776",
+    "file": "品牌与站点-Dribbble.svg"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "Figma",
+    "node": "2026:3781",
+    "file": "品牌与站点-Figma.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "视频",
+    "node": "2185:4972",
+    "file": "类型-视频.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "PPT",
+    "node": "2185:4948",
+    "file": "类型-PPT.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "文本",
+    "node": "2185:4964",
+    "file": "类型-文本.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "音乐",
+    "node": "2185:4968",
+    "file": "类型-音乐.png"
+  },
+  {
+    "category": "品牌与站点",
+    "name": "ChatGPT",
+    "node": "2026:3789",
+    "file": "品牌与站点-ChatGPT.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "Excel",
+    "node": "2185:4944",
+    "file": "类型-Excel.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "Word",
+    "node": "2185:4940",
+    "file": "类型-Word.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "图片",
+    "node": "2185:4952",
+    "file": "类型-图片.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "PDF",
+    "node": "2185:4936",
+    "file": "类型-PDF.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "安卓",
+    "node": "2191:4314",
+    "file": "类型-安卓.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "其他",
+    "node": "2185:4980",
+    "file": "类型-其他.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "性能刷新",
+    "node": "2283:3198",
+    "file": "浏览器工具栏-性能刷新.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "后退",
+    "node": "2282:2799",
+    "file": "浏览器工具栏-后退-16px.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "前进",
+    "node": "2282:2814",
+    "file": "浏览器工具栏-前进-16px.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "刷新",
+    "node": "2282:2829",
+    "file": "浏览器工具栏-刷新.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "主页",
+    "node": "2282:2864",
+    "file": "浏览器工具栏-主页.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "收藏网页",
+    "node": "2283:3126",
+    "file": "menu-star.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "问 AI",
+    "node": "2272:2940",
+    "file": "ask-ai.png"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "插件中心",
+    "node": "2283:3132",
+    "file": "浏览器工具栏-插件中心.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "已收藏网页",
+    "node": "2283:3120",
+    "file": "浏览器工具栏-已收藏网页.png"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "极速模式",
+    "node": "2283:3114",
+    "file": "浏览器工具栏-极速模式.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "下载",
+    "node": "2283:3138",
+    "file": "浏览器工具栏-下载.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "恢复页签",
+    "node": "2282:2993",
+    "file": "浏览器工具栏-恢复页签.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "用户头像",
+    "node": "2283:3158",
+    "file": "浏览器工具栏-用户头像.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "新建页签",
+    "node": "2282:2894",
+    "file": "浏览器工具栏-新建页签-16px.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "复制链接",
+    "node": "2272:2903",
+    "file": "浏览器工具栏-复制链接.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "最小化",
+    "node": "2282:2949",
+    "file": "Windows-窗口控制-最小化.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "最大化",
+    "node": "2282:2957",
+    "file": "Windows-窗口控制-最大化.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "关闭",
+    "node": "2282:2973",
+    "file": "Windows-窗口控制-关闭.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "还原窗口",
+    "node": "2283:3061",
+    "file": "Windows-窗口控制-还原窗口.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "页签数量",
+    "node": "2283:3023",
+    "file": "标签-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "AI 搜索",
+    "node": "2272:2741",
+    "file": "AI-与划词-AI-搜索-16px.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "密码设置",
+    "node": "2283:3337",
+    "file": "设置页导航-密码设置.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "Word 总结",
+    "node": "2272:2746",
+    "file": "AI-与划词-Word-总结.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "清晰",
+    "node": "2272:2817",
+    "file": "AI-与划词-清晰.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "编辑",
+    "node": "2272:2829",
+    "file": "AI-与划词-编辑.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "搜索",
+    "node": "2272:2936",
+    "file": "AI-与划词-搜索-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "添加标签页",
+    "node": "2146:6432",
+    "file": "menu-add-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "上传文件和图片",
+    "node": "2146:6478",
+    "file": "menu-upload-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "新对话",
+    "node": "2272:2853",
+    "file": "AI-与划词-新对话-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "发送",
+    "node": "2282:3051",
+    "file": "AI-与划词-发送-16px.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "AI 同声传译",
+    "node": "2272:2865",
+    "file": "AI-与划词-AI-同声传译.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "网页设置",
+    "node": "2272:2918",
+    "file": "AI-与划词-网页设置.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "程序",
+    "node": "2330:3356",
+    "file": "下载弹窗-程序.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "其他",
+    "node": "2330:3358",
+    "file": "下载弹窗-其他.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "ios",
+    "node": "2191:4319",
+    "file": "类型-ios.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "URL",
+    "node": "2191:4184",
+    "file": "类型-URL.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "压缩包",
+    "node": "2185:4976",
+    "file": "类型-压缩包.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "文件夹",
+    "node": "2191:4307",
+    "file": "文件类型-文件夹.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "URL new",
+    "node": "2191:4201",
+    "file": "类型-URL-new.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "dwg",
+    "node": "2191:4372",
+    "file": "类型-dwg.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "配置文件",
+    "node": "2191:4367",
+    "file": "类型-配置文件.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "exe",
+    "node": "2191:4324",
+    "file": "类型-exe.png"
+  },
+  {
+    "category": "文件类型",
+    "name": "字体",
+    "node": "2191:4347",
+    "file": "类型-字体.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "rp",
+    "node": "2191:4333",
+    "file": "类型-rp.png"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "打印",
+    "node": "2272:2899",
+    "file": "浏览器工具栏-打印.svg"
+  },
+  {
+    "category": "文件类型",
+    "name": "未知文件",
+    "node": "2191:4384",
+    "file": "类型-未知文件.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "媒体控制",
+    "node": "2283:3144",
+    "file": "浏览器工具栏-媒体控制.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "内存占用",
+    "node": "2272:2895",
+    "file": "浏览器工具栏-内存占用.svg"
+  },
+  {
+    "category": "浏览器工具栏",
+    "name": "清理痕迹",
+    "node": "2286:3251",
+    "file": "浏览器工具栏-清理痕迹.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "深色模式",
+    "node": "2283:3234",
+    "file": "浏览器框架-深色模式.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "浅色模式",
+    "node": "2283:3240",
+    "file": "浏览器框架-浅色模式.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "跟随系统",
+    "node": "2283:3246",
+    "file": "浏览器框架-跟随系统.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "升级",
+    "node": "2283:3297",
+    "file": "浏览器框架-升级.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "默认浏览器",
+    "node": "2283:3258",
+    "file": "浏览器框架-默认浏览器.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "皮肤中心",
+    "node": "2283:3053",
+    "file": "Windows-窗口控制-皮肤中心.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "无痕模式实心",
+    "node": "2283:3047",
+    "file": "Windows-窗口控制-无痕模式实心.svg"
+  },
+  {
+    "category": "浏览器框架",
+    "name": "设置",
+    "node": "2339:49471",
+    "file": "浏览器框架-设置.svg"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "无痕模式标记",
+    "node": "2283:3077",
+    "file": "Windows-窗口控制-无痕模式标记.png"
+  },
+  {
+    "category": "Windows 窗口控制",
+    "name": "无痕模式",
+    "node": "2283:3041",
+    "file": "Windows-窗口控制-无痕模式.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "基本设置",
+    "node": "2297:3278",
+    "file": "设置页导航-基本设置.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "性能优化",
+    "node": "2283:3347",
+    "file": "设置页导航-性能优化.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "关于浏览器",
+    "node": "2297:3293",
+    "file": "设置页导航-关于浏览器.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "图片总结",
+    "node": "2272:2766",
+    "file": "AI-与划词-图片总结.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "翻译",
+    "node": "2272:2793",
+    "file": "AI-与划词-翻译.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "喜欢",
+    "node": "2272:2857",
+    "file": "AI-与划词-喜欢.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "截图",
+    "node": "2272:2782",
+    "file": "AI-与划词-截图.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "搜索（反色）",
+    "node": "2282:3061",
+    "file": "AI-与划词-搜索（反色）.svg"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "工具箱",
+    "node": "2286:3386",
+    "file": "浏览器侧边栏-工具箱.png"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "AI 助手",
+    "node": "2286:3334",
+    "file": "浏览器侧边栏-AI-助手.png"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "列表",
+    "node": "2286:3289",
+    "file": "浏览器侧边栏-列表.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "全部",
+    "node": "2330:3346",
+    "file": "下载弹窗-全部.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "压缩",
+    "node": "2330:3354",
+    "file": "下载弹窗-压缩.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "高级设置",
+    "node": "2297:3330",
+    "file": "设置页导航-高级设置.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "密码",
+    "node": "2283:3329",
+    "file": "设置页导航-密码.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "界面设置",
+    "node": "2297:3341",
+    "file": "设置页导航-界面设置.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "安全设置",
+    "node": "2297:3317",
+    "file": "设置页导航-安全设置.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "网页总结",
+    "node": "2272:2752",
+    "file": "AI-与划词-网页总结.svg"
+  },
+  {
+    "category": "设置页导航",
+    "name": "智能实验室",
+    "node": "2297:3306",
+    "file": "设置页导航-智能实验室.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "视频总结",
+    "node": "2272:2772",
+    "file": "AI-与划词-视频总结.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "PDF 总结",
+    "node": "2272:2760",
+    "file": "AI-与划词-PDF-总结.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "大纲",
+    "node": "2272:2808",
+    "file": "AI-与划词-大纲.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "对话",
+    "node": "2272:2786",
+    "file": "AI-与划词-对话.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "脑图",
+    "node": "2272:2801",
+    "file": "AI-与划词-脑图.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "思考",
+    "node": "2272:2778",
+    "file": "AI-与划词-思考.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "光标",
+    "node": "2272:2834",
+    "file": "AI-与划词-光标.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "打开",
+    "node": "2272:2932",
+    "file": "AI-与划词-打开.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "AI 翻译",
+    "node": "2272:2870",
+    "file": "AI-与划词-AI-翻译.svg"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "不喜欢",
+    "node": "2272:2861",
+    "file": "AI-与划词-不喜欢.svg"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "游戏",
+    "node": "2286:3366",
+    "file": "浏览器侧边栏-游戏.png"
+  },
+  {
+    "category": "AI 与划词",
+    "name": "添加附件",
+    "node": "2146:6692",
+    "file": "AI-与划词-添加附件.svg"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "书签",
+    "node": "2286:3301",
+    "file": "浏览器侧边栏-书签.svg"
+  },
+  {
+    "category": "浏览器侧边栏",
+    "name": "历史",
+    "node": "2286:3322",
+    "file": "浏览器侧边栏-历史.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "多媒体",
+    "node": "2330:3350",
+    "file": "下载弹窗-多媒体.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "文档",
+    "node": "2330:3352",
+    "file": "下载弹窗-文档.svg"
+  },
+  {
+    "category": "下载弹窗",
+    "name": "图片",
+    "node": "2330:3348",
+    "file": "下载弹窗-图片.svg"
+  }
+]

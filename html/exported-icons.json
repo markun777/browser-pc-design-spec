@@ -4,181 +4,181 @@
     "name": "通用操作/关闭",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-3035.svg"
+    "file": "通用操作-关闭.svg"
   },
   {
     "node": "2210:2432",
     "name": "通用操作/右向尖括号",
     "width": 16,
     "height": 16,
-    "file": "icon-2210-2432.svg"
+    "file": "通用操作-右向尖括号.svg"
   },
   {
     "node": "2311:3372",
     "name": "通用操作/下向尖括号",
     "width": 16,
     "height": 16,
-    "file": "icon-2311-3372.svg"
+    "file": "通用操作-下向尖括号.svg"
   },
   {
     "node": "2311:3085",
     "name": "品牌与站点/联想浏览器",
     "width": 16,
     "height": 16,
-    "file": "icon-2311-3085.svg"
+    "file": "new-tab.png"
   },
   {
     "node": "2312:3393",
     "name": "品牌与站点/翻译插件",
     "width": 16,
     "height": 16,
-    "file": "icon-2312-3393.svg"
+    "file": "品牌与站点-翻译插件.svg"
   },
   {
     "node": "2282:2919",
     "name": "通用操作/更多",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2919.svg"
+    "file": "通用操作-更多.svg"
   },
   {
     "node": "2026:3766",
     "name": "书签栏/手机书签（星标）",
     "width": 16,
     "height": 16,
-    "file": "icon-2026-3766.svg"
+    "file": "书签栏-手机书签（星标）.svg"
   },
   {
     "node": "2286:3211",
     "name": "书签栏/手机书签（设备）",
     "width": 16,
     "height": 16,
-    "file": "icon-2286-3211.svg"
+    "file": "书签栏-手机书签（设备）.svg"
   },
   {
     "node": "2272:2940",
     "name": "浏览器工具栏/问 AI",
     "width": 16,
     "height": 16,
-    "file": "icon-2272-2940.svg"
+    "file": "浏览器工具栏-问-AI.svg"
   },
   {
     "node": "2283:3132",
     "name": "浏览器工具栏/插件中心",
     "width": 16,
     "height": 16,
-    "file": "icon-2283-3132.svg"
+    "file": "浏览器工具栏-插件中心.svg"
   },
   {
     "node": "2283:3138",
     "name": "浏览器工具栏/下载",
     "width": 16,
     "height": 16,
-    "file": "icon-2283-3138.svg"
+    "file": "浏览器工具栏-下载.svg"
   },
   {
     "node": "2283:3158",
     "name": "浏览器工具栏/用户头像",
     "width": 16,
     "height": 16,
-    "file": "icon-2283-3158.svg"
+    "file": "浏览器工具栏-用户头像.svg"
   },
   {
     "node": "2282:2894",
     "name": "浏览器工具栏/新建页签",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2894.svg"
+    "file": "浏览器工具栏-新建页签.svg"
   },
   {
     "node": "2282:2949",
     "name": "Windows 窗口控制/最小化",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2949.svg"
+    "file": "Windows-窗口控制-最小化.svg"
   },
   {
     "node": "2282:2957",
     "name": "Windows 窗口控制/最大化",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2957.svg"
+    "file": "Windows-窗口控制-最大化.svg"
   },
   {
     "node": "2282:2973",
     "name": "Windows 窗口控制/关闭",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2973.svg"
+    "file": "Windows-窗口控制-关闭.svg"
   },
   {
     "node": "2272:2741",
     "name": "AI 与划词/AI 搜索",
     "width": 16,
     "height": 16,
-    "file": "icon-2272-2741.svg"
+    "file": "AI-与划词-AI-搜索.svg"
   },
   {
     "node": "2272:2936",
     "name": "AI 与划词/搜索",
     "width": 16,
     "height": 16,
-    "file": "icon-2272-2936.svg"
+    "file": "AI-与划词-搜索.svg"
   },
   {
     "node": "2282:3051",
     "name": "AI 与划词/发送",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-3051.svg"
+    "file": "AI-与划词-发送.svg"
   },
   {
     "node": "2026:3770",
     "name": "书签栏/未命名文件夹",
     "width": 16,
     "height": 16,
-    "file": "icon-2026-3770.svg"
+    "file": "书签栏-未命名文件夹.svg"
   },
   {
     "node": "2283:3198",
     "name": "浏览器工具栏/性能刷新",
     "width": 16,
     "height": 16,
-    "file": "icon-2283-3198.svg"
+    "file": "浏览器工具栏-性能刷新.svg"
   },
   {
     "node": "2282:2799",
     "name": "浏览器工具栏/后退",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2799.svg"
+    "file": "浏览器工具栏-后退.svg"
   },
   {
     "node": "2282:2814",
     "name": "浏览器工具栏/前进",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2814.svg"
+    "file": "浏览器工具栏-前进.svg"
   },
   {
     "node": "2282:2829",
     "name": "浏览器工具栏/刷新",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2829.svg"
+    "file": "浏览器工具栏-刷新.svg"
   },
   {
     "node": "2282:2864",
     "name": "浏览器工具栏/主页",
     "width": 16,
     "height": 16,
-    "file": "icon-2282-2864.svg"
+    "file": "浏览器工具栏-主页.svg"
   },
   {
     "node": "2272:2853",
     "name": "AI 与划词/新对话",
     "width": 16,
     "height": 16,
-    "file": "icon-2272-2853.svg"
+    "file": "AI-与划词-新对话.svg"
   }
 ]

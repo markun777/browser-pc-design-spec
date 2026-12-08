@@ -66,16 +66,6 @@
   },
   {
     "node": "2011:4191",
-    "name": "imgStar2",
-    "file": "bdff0.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "imgStar3",
-    "file": "17322.svg"
-  },
-  {
-    "node": "2011:4191",
     "name": "img3",
     "file": "1f3e5.svg"
   },
@@ -102,47 +92,12 @@
   {
     "node": "2011:4191",
     "name": "imgIcon",
-    "file": "4f211.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "img5",
-    "file": "9fe64.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "img6",
-    "file": "08b6e.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "img7",
-    "file": "42c68.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "imgStroke1",
-    "file": "251d9.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "imgStroke3",
-    "file": "3adf6.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "imgStroke5",
-    "file": "c51bb.svg"
-  },
-  {
-    "node": "2011:4191",
-    "name": "img8",
-    "file": "96cf6.svg"
+    "file": "站点-BBC.svg"
   },
   {
     "node": "2011:4191",
     "name": "imgL",
-    "file": "65a32.svg"
+    "file": "页签-底部圆角.svg"
   },
   {
     "node": "2011:4191",
@@ -393,5 +348,25 @@
     "node": "2473:2725",
     "name": "img1",
     "file": "d162d.svg"
+  },
+  {
+    "node": "2146:6432",
+    "name": "菜单示例 · add",
+    "file": "menu-add.svg"
+  },
+  {
+    "node": "2146:6478",
+    "name": "菜单示例 · upload",
+    "file": "menu-upload.svg"
+  },
+  {
+    "node": "2283:3126",
+    "name": "菜单示例 · star",
+    "file": "menu-star.svg"
+  },
+  {
+    "node": "2651:2767",
+    "name": "菜单示例 · link",
+    "file": "menu-link.svg"
   }
 ]
