@@ -169,12 +169,11 @@ const pages = {
   'ai-demos'() {
     const demos = [
       ['Browser-Bot-Home.html','AI 助手 · 首页','浏览器框架内嵌 AI 助手首页，含独立浅色主题。'],
-      ['Bot-Response-Demo.html','BOT · 回复组件','AI 回复消息的组件组合演示。'],
       ['Assistant-UI-Markdown-Preview.html','assistant-ui · Markdown 样式','AI 回复中 Markdown 内容的排版预览。'],
       ['Assistant-UI-Tool-Icons.html','assistant-ui · 工具图标','AI 工具调用图标集合。']
     ];
     return '<p class="intro">独立 AI 场景演示页，供 H5 Demo 组合复用。各页为独立完整文档，不随组件库主题切换；点击卡片打开新页面。</p>'+
-    '<div class="demo-grid">'+demos.map(([file,title,desc])=>'<a class="card demo-link" href="'+file+'" target="_blank" rel="noreferrer"><div class="preview" style="min-height:88px;padding:20px 24px;justify-content:flex-start"><h2>'+title+'</h2><p style="color:var(--muted);font-size:12px;line-height:17px">'+desc+'</p></div></a>').join('')+'</div>';
+    '<div class="demo-list">'+demos.map(([file,title,desc])=>'<a class="demo-link" href="'+file+'" target="_blank" rel="noreferrer"><span class="demo-text"><strong>'+title+'</strong><small>'+desc+'</small></span><span class="demo-open">打开 ↗</span></a>').join('')+'</div>';
   },
   icons() {
     const categories = Map.groupBy(iconCatalog, icon => icon.category);
