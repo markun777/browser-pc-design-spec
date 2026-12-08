@@ -143,7 +143,7 @@ const pages = {
     group('下拉选择器','1970:3332','<div class="row">'+selectBox()+selectBox(true)+'</div>')+
     group('复选框与开关','1952:3297','<div class="stack"><div class="row">'+check('未选中')+check('已选中',true)+check('禁用',true,true)+check('半选')+'</div><div class="row">'+switchButton(false)+switchButton(true)+switchButton(true,true)+'</div></div>')+
     group('分段切换','1952:3395','<div class="segmented"><button aria-pressed="true">搜索</button><button aria-pressed="false">问AI</button></div>')+
-    group('分段切换 B · 底部指示线','2909:25390','<div class="row">'+[['A','B','C'],['A','较长文案选项','C']].map(labels=>'<div class="segmented-b">'+labels.map((label,i)=>'<button aria-pressed="'+(i===1)+'">'+label+'</button>').join('')+'</div>').join('')+'</div>');
+    group('分段切换 B · 底部指示线','2909:25390','<div class="row">'+[['网页','图片','视频'],['网页','较长的分类名称','视频']].map(labels=>'<div class="segmented-b">'+labels.map((label,i)=>'<button aria-pressed="'+(i===1)+'">'+label+'</button>').join('')+'</div>').join('')+'</div>');
   },
   menus() {
     return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','menu-add.svg')+menuItem('上传文件或图片','menu-upload.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签操作-整理书签.png',true)+menuItem('常用链接','menu-star.svg')+'</div>',true)+

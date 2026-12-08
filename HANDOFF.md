@@ -3,7 +3,7 @@
 ## 本轮已完成（2026-12-08）：同步新进度并更新 HTML 预览
 
 - 本地 main 与远端分叉（e2d7aef 与远端 a9e76d7 同内容不同提交），已 merge origin/main（含 2193cd2 README 更新），合并产生的 README 重复段落已按远端 Windows 版结构去重。工作区既有改动全部保留。
-- 新增「分段切换 B」预览（表单控件页，节点 2909:25390）：外层高 32、选项高 28、圆角 8，主题蓝指示线 28×3 居中；含长文案撑宽实例。Playwright 实测几何全部命中，浅深截图 `output/review/forms-segmented-b-{light,dark}.png`。外层圆角 10 与母版底线保留方式为实现取值，Figma 未读取核对（当前无可用 Figma 连接），待与源文件对照。带图标实例未做。
+- 新增「分段切换 B」预览（表单控件页，节点 2909:25390）：外层高 32、选项高 28、圆角 8，主题蓝指示线 28×3 居中；含长文案撑宽实例。Playwright 实测几何全部命中，浅深截图 `output/review/forms-segmented-b-{light,dark}.png`。同日按用户反馈修正：组件本体去掉底色与底线（「没底」，分割线交场景容器），占位文案改为「网页／图片／视频」及长文案实例。带图标实例未做。
 - 新增「AI 场景 Demo」导航页（应用分组）：链接四个独立演示页 Browser-Bot-Home / Bot-Response-Demo / Assistant-UI-Markdown-Preview / Assistant-UI-Tool-Icons。四页均 200、无坏图无脚本错误；均为独立完整文档，不随组件库主题切换。Bot 首页截图 `output/review/ai-bot-home.png`。
 - 同日按用户反馈调整：导航移除「BOT · 回复组件」入口（文件保留），布局由不等高卡片网格改为全宽列表行（标题+说明+右侧「打开 ↗」），浅深截图 `output/review/ai-demos-list-light.png`。
 - 全量回归：12 路由 × 浅深 24 组合，无脚本错误、无坏图、无缺失遮罩；切图页 168 项全部加载。主题存储键为 `pc-spec-theme`（此前误用 `theme` 导致深色轮未生效，已纠正）。
