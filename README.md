@@ -2,6 +2,13 @@
 
 Windows 版的规范维护入口。GitHub 存放规范摘要、项目交接和已选用的图标源文件。组件、样式、变量和画板以 Figma 源文件为准。
 
+## 2026-12-08 规范更新
+
+- [表单控件画板](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2206-4978) 已重新排布七组组件，保留原母版和实例引用。
+- [分段切换 B](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2909-25390) 已补齐 A／B／C 选中态。外层高 32 px，选项高 28 px，选项圆角 8 px，底部主题蓝指示线 28 × 3 px。场景分割线建议由外层布局管理，目前母版仍保留底线。
+- [设置行](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1915-4805) 的单行和双行默认高度统一为 64 px。[单选列表选中态](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2473-2715) 的外框使用主题蓝 30% 不透明度。
+- 本地 HTML 已验证菜单圆角为外 12 px、留白 4 px、内 8 px。划词工具栏使用外圆角 12 px，功能热区高 24 px、圆角 4 px，四周留白和按钮间隙可拖动工具栏。这批 HTML 实现尚未提交到 GitHub，菜单圆角也尚未回填 Figma。
+
 ## 当前规范范围
 
 适用于联想浏览器 PC 端（Windows）的设计参考和交互演示。组件和状态会持续补齐，使用时请查看本仓库 README 和 Figma 的最新版本。
