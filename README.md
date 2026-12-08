@@ -4,6 +4,8 @@ Windows 版的规范维护入口。GitHub 存放规范摘要、项目交接和�
 
 ## 2026-12-08 规范更新
 
+- [图标库](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1-3) 已发布 148 项图标改名，移除组件名中的斜杠前缀，由画布分区负责分类。此轮其余 42 项变更未发布，跨文件替换面板尚待复测。
+- [Windows 框架](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2011-4191) 的页签栏、工具栏和书签栏已在源文件补绑 7 处图标。读回确认 31 处可见图标均引用规范母版。地址栏收藏沿用辅助色，`BBC.CN` 页签暂沿用原有 `Medium` 图标。此次框架绑定尚未发布。
 - [表单控件画板](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2206-4978) 已重新排布七组组件，保留原母版和实例引用。
 - [分段切换 B](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2909-25390) 已补齐 A／B／C 选中态。外层高 32 px，选项高 28 px，选项圆角 8 px，底部主题蓝指示线 28 × 3 px。场景分割线建议由外层布局管理，目前母版仍保留底线。
 - [设置行](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1915-4805) 的单行和双行默认高度统一为 64 px。[单选列表选中态](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2473-2715) 的外框使用主题蓝 30% 不透明度。
