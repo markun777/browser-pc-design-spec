@@ -1,4 +1,4 @@
-const source = await fetch('tokens.json').then(r => r.json());
+const source = await fetch('tokens.json?v=20261209-border-rename').then(r => r.json());
 const assets = await fetch('assets.json?v=20261202-icon-catalog').then(r => r.json());
 const iconCatalog = await fetch('icon-catalog.json?v=20261204-icon-sharp').then(r => r.json());
 const byId = new Map(source.variables.map(v => [v.id, v]));
@@ -14,7 +14,7 @@ const cssTokens = {
   shallow:'背景/浅层背景', text:'文字·图标/主要', secondary:'文字·图标/次要', muted:'文字·图标/辅助',
   weak:'文字·图标/输入提示与弱图标', brand:'主题色/主题蓝', 'brand-hover':'主题色/主要按钮悬停',
   'brand-pressed':'主题色/主要按钮按下', 'brand-tint':'主题色/蓝色描边与文字按钮悬停',
-  border:'边框/默认边框', line:'边框/分割线', 'input-border':'边框/输入框',
+  border:'边框/默认描边', line:'边框/分割线', 'input-border':'边框/输入框',
   hover:'交互/默认悬停', pressed:'交互/按下和选中', inverse:'背景/反色提示',
   'on-inverse':'文字·图标/反色提示', 'on-brand':'文字·图标/彩色实底按钮前景',
   tabbar:'背景/浏览器框架/页签栏', 'active-surface':'背景/浏览器框架/活动表面'
