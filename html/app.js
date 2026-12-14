@@ -1,6 +1,6 @@
 const source = await fetch('tokens.json?v=20261209-border-rename').then(r => r.json());
 const assets = await fetch('assets.json?v=20261202-icon-catalog').then(r => r.json());
-const iconCatalog = await fetch('icon-catalog.json?v=20261204-icon-sharp').then(r => r.json());
+const iconCatalog = await fetch('icon-catalog.json?v=20261214-six-sections').then(r => r.json());
 const byId = new Map(source.variables.map(v => [v.id, v]));
 const byName = new Map(source.variables.map(v => [v.name, v]));
 const colorCollection = source.collections.find(c => c.name.includes('Browser Variable'));
@@ -47,9 +47,9 @@ const icons = {
   back:'浏览器工具栏-后退.svg', forward:'浏览器工具栏-前进.svg', refresh:'浏览器工具栏-刷新.svg', home:'浏览器工具栏-主页.svg',
   minimize:'Windows-窗口控制-最小化.svg', maximize:'Windows-窗口控制-最大化.svg', windowClose:'Windows-窗口控制-关闭.svg', more:'通用操作-更多.svg'
 };
-const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261211);'+style+'"></span>';
-function icon(name) { return '<span aria-hidden="true" class="icon" style="--icon:url(assets/'+icons[name]+'?v=20261211)"></span>'; }
-function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261211" alt="'+alt+'">'; }
+const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261214);'+style+'"></span>';
+function icon(name) { return '<span aria-hidden="true" class="icon" style="--icon:url(assets/'+icons[name]+'?v=20261214)"></span>'; }
+function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261214" alt="'+alt+'">'; }
 function button(label, appearance='primary', size='', extra='') { return '<button class="ds-button '+appearance+' '+size+'" '+extra+'>'+label+'</button>'; }
 function group(title, node, body, canvas=false, fileKey='UZ7lBn8owqLzarfDYM1j5Z') {
   const id='g-'+[...title].map(c=>c.charCodeAt(0)).join('');
@@ -177,7 +177,7 @@ const pages = {
   },
   icons() {
     const categories = Map.groupBy(iconCatalog, icon => icon.category);
-    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261211" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
+    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261214" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
   },
   colors() {
     const colors=source.variables.filter(v=>v.type==='COLOR');
