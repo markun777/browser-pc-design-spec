@@ -41,15 +41,15 @@ function applyTheme() {
 }
 function asset(node, name) { return assets.find(a => a.node === node && a.name === name)?.file; }
 const icons = {
-  close:'通用操作-关闭.svg', down:'通用操作-下向尖括号.svg', search:'AI-与划词-搜索.svg',
-  add:'浏览器工具栏-新建页签-16px.svg', edit:'AI-与划词-新对话.svg', next:'通用操作-右向尖括号.svg',
-  send:'AI-与划词-发送.svg', attach:'AI-与划词-添加附件.svg',
-  back:'浏览器工具栏-后退.svg', forward:'浏览器工具栏-前进.svg', refresh:'浏览器工具栏-刷新.svg', home:'浏览器工具栏-主页.svg',
+  close:'通用操作-关闭.svg', down:'通用操作-下向尖括号.svg', search:'AI-与划词-搜索-16px.svg',
+  add:'浏览器工具栏-新建页签-16px.svg', edit:'AI-与划词-新对话-16px.svg', next:'通用操作-右向尖括号.svg',
+  send:'AI-与划词-发送-16px.svg', attach:'AI-与划词-添加附件.svg',
+  back:'浏览器工具栏-后退-16px.svg', forward:'浏览器工具栏-前进-16px.svg', refresh:'浏览器工具栏-刷新.svg', home:'浏览器工具栏-主页.svg',
   minimize:'Windows-窗口控制-最小化.svg', maximize:'Windows-窗口控制-最大化.svg', windowClose:'Windows-窗口控制-关闭.svg', more:'通用操作-更多.svg'
 };
-const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261214e);'+style+'"></span>';
-function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261214e)"></span>'; }
-function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261214e" alt="'+alt+'">'; }
+const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261214g);'+style+'"></span>';
+function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261214g)"></span>'; }
+function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261214g" alt="'+alt+'">'; }
 function button(label, appearance='primary', size='', extra='') { return '<button class="ds-button '+appearance+' '+size+'" '+extra+'>'+label+'</button>'; }
 function group(title, node, body, canvas=false, fileKey='UZ7lBn8owqLzarfDYM1j5Z') {
   const id='g-'+[...title].map(c=>c.charCodeAt(0)).join('');
@@ -71,7 +71,7 @@ function check(label, checked=false, disabled=false) {
   return '<label class="check"><input type="checkbox" '+(checked?'checked ':'')+(disabled?'disabled ':'')+'>'+label+'</label>';
 }
 function menuItem(label, leading, tail=false, compact=false) {
-  const sizes = {'menu-add.svg': '20px', 'menu-upload.svg': '20.4px'};
+  const sizes = {};
   const multitone = new Set(['书签栏-文件夹.svg','类型-文本.svg','类型-字体.svg','类型-未知文件.svg']);
   const leadingIcon = leading?.endsWith('.png') || multitone.has(leading) ? image(leading) : leading ? rawIcon(leading, sizes[leading] ? 'mask-size:'+sizes[leading] : '') : '';
   return '<button class="menu-item '+(compact?'compact':'')+'">'+leadingIcon+'<span>'+label+'</span>'+(tail?'<span class="tail">'+icon('next')+'</span>':'')+'</button>';
@@ -82,7 +82,7 @@ function panel() {
 function selectionToolbar() {
   const items = [
     ['复制','通用操作-复制.svg'], ['问 AI','ask-ai-3x.png'],
-    ['打开','AI-与划词-打开.svg'], ['搜索','AI-与划词-搜索.svg'],
+    ['打开','AI-与划词-打开.svg'], ['搜索','AI-与划词-搜索-16px.svg'],
     ['解读','AI-与划词-大纲.svg'], ['总结','AI-与划词-思考.svg'], ['翻译','AI-与划词-翻译.svg']
   ];
   return '<div class="selection-stage"><div class="selection-toolbar" role="group" aria-label="划词工具栏">'+items.map(([label,file])=>'<button type="button">'+(file.endsWith('.png')?image(file):rawIcon(file))+'<span>'+label+'</span></button>').join('')+'</div></div>';
@@ -146,8 +146,8 @@ const pages = {
     group('分段切换 B · 底部指示线','2909:25390','<div class="row">'+[['网页','图片','视频'],['网页','较长的分类名称','视频']].map(labels=>'<div class="segmented-b">'+labels.map((label,i)=>'<button aria-pressed="'+(i===1)+'">'+label+'</button>').join('')+'</div>').join('')+'</div>');
   },
   menus() {
-    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','menu-add.svg')+menuItem('上传文件或图片','menu-upload.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签操作-整理书签.png',true)+menuItem('常用链接','menu-star.svg')+'</div>',true)+
-    group('紧凑菜单 · 32 px / 12 px','1888:4270','<div class="menu">'+menuItem('设计','书签操作-整理书签.png',true,true)+menuItem('Figma Design UI Kit','menu-link.svg',false,true)+menuItem('Google','menu-link.svg',false,true)+menuItem('ChatGPT','menu-link.svg',false,true)+'</div>',true)+
+    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','menu-add-16px.svg')+menuItem('上传文件或图片','menu-upload-16px.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签栏-打开文件夹.png',true)+menuItem('常用链接','menu-star.svg')+'</div>',true)+
+    group('紧凑菜单 · 32 px / 12 px','1888:4270','<div class="menu">'+menuItem('设计','书签栏-打开文件夹.png',true,true)+menuItem('Figma Design UI Kit','menu-link.svg',false,true)+menuItem('Google','menu-link.svg',false,true)+menuItem('ChatGPT','menu-link.svg',false,true)+'</div>',true)+
     group('单选列表','2473:2725','<div class="stack" style="max-width:400px">'+[['合并两份书签（推荐）','合并标题和网址相同的书签。'],['使用这台电脑的书签','使用本机保存的书签。'],['使用当前账号的书签','使用账号中保存的书签。']].map(([h,d],i)=>'<label class="choice"><input class="radio" type="radio" name="bookmark-choice" '+(!i?'checked':'')+'><span><strong>'+h+'</strong><small>'+d+'</small></span><button class="ds-button small text-button choice-action" type="button" tabindex="-1">预览</button></label>').join('')+'</div>');
   },
   settings() {
@@ -177,7 +177,7 @@ const pages = {
   },
   icons() {
     const categories = Map.groupBy(iconCatalog, icon => icon.category);
-    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261214e" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
+    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261214g" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
   },
   colors() {
     const colors=source.variables.filter(v=>v.type==='COLOR');
@@ -187,7 +187,7 @@ const pages = {
 function browserMarkup() {
   const control=(name,label)=>'<button class="icon-button" aria-label="'+label+'">'+icon(name)+'</button>';
   const tab=(label,file,selected=false)=>'<button class="tab '+(selected?'selected':'')+'"><span class="tab-inner">'+image(file)+'<span class="tab-name">'+label+'</span>'+rawIcon('Close-small-关闭-小.svg')+'</span></button>';
-  return '<div class="browser"><div class="tabs"><button class="pinned-tab" aria-label="问 AI 常驻页签" aria-pressed="false"><span class="pinned-inner">'+image('ask-ai-3x.png')+'</span></button>'+tab('新标签页','new-tab-3x.png',true)+tab('BBC.CN',asset('2011:4191','imgIcon'))+control('add','新建标签页')+'<div class="window-controls">'+[['标签-16px.svg','页签列表'],['Windows-窗口控制-无痕模式.svg','隐私模式'],['Windows-窗口控制-皮肤中心.svg','皮肤']].map(([id,label])=>'<button class="shell-button" aria-label="'+label+'">'+rawIcon(id)+'</button>').join('')+rawIcon('分割.svg','width:16px;height:34px')+['minimize','maximize','windowClose'].map((n,i)=>'<button class="icon-button'+(n==='windowClose'?' window-close':'')+'" aria-label="'+['最小化','最大化','关闭窗口'][i]+'">'+icon(n)+'</button>').join('')+'</div></div><div class="toolbar"><div class="toolbar-nav">'+['back','forward','refresh','home'].map((n,i)=>control(n,['后退','前进','刷新','主页'][i])).join('')+'</div>'+addressMarkup()+'<div class="toolbar-tools"><button class="ask-ai">'+image('ask-ai-3x.png')+'<span>问AI</span></button>'+[['浏览器工具栏-插件中心.svg','插件'],['浏览器工具栏-下载.svg','下载']].map(([id,label])=>'<button class="icon-button" aria-label="'+label+'">'+rawIcon(id)+'</button>').join('')+'<div class="restore-tabs" role="group" aria-label="页签恢复"><button type="button" aria-label="恢复页签"></button><button type="button" aria-label="展开恢复页签选项"></button>'+rawIcon('浏览器工具栏-恢复页签组合.svg')+'</div>'+control('more','更多')+'<button class="icon-button avatar-button" aria-label="个人中心">'+rawIcon('浏览器工具栏-用户头像.svg','width:20px;height:20px')+'</button></div></div><div class="bookmarks">'+[['书签栏-手机书签（星标）.svg','书签'],['书签栏-书签.svg','手机书签'],['书签栏-未命名文件夹.svg','未命名文件夹']].map(([file,label])=>'<button class="bookmark">'+image(file)+'<span>'+label+'</span></button>').join('')+'</div></div>';
+  return '<div class="browser"><div class="tabs"><button class="pinned-tab" aria-label="问 AI 常驻页签" aria-pressed="false"><span class="pinned-inner">'+image('ask-ai-3x.png')+'</span></button>'+tab('新标签页','new-tab-3x.png',true)+tab('BBC.CN',asset('2011:4191','imgIcon'))+control('add','新建标签页')+'<div class="window-controls">'+[['标签-16px.svg','页签列表'],['Windows-窗口控制-无痕模式.svg','隐私模式'],['Windows-窗口控制-皮肤中心.svg','皮肤']].map(([id,label])=>'<button class="shell-button" aria-label="'+label+'">'+rawIcon(id)+'</button>').join('')+rawIcon('分割.svg','width:16px;height:34px')+['minimize','maximize','windowClose'].map((n,i)=>'<button class="icon-button'+(n==='windowClose'?' window-close':'')+'" aria-label="'+['最小化','最大化','关闭窗口'][i]+'">'+icon(n)+'</button>').join('')+'</div></div><div class="toolbar"><div class="toolbar-nav">'+['back','forward','refresh','home'].map((n,i)=>control(n,['后退','前进','刷新','主页'][i])).join('')+'</div>'+addressMarkup()+'<div class="toolbar-tools"><button class="ask-ai">'+image('ask-ai-3x.png')+'<span>问AI</span></button>'+[['浏览器工具栏-插件中心.svg','插件'],['浏览器工具栏-下载.svg','下载']].map(([id,label])=>'<button class="icon-button" aria-label="'+label+'">'+rawIcon(id)+'</button>').join('')+'<div class="restore-tabs" role="group" aria-label="页签恢复"><button type="button" aria-label="恢复页签"></button><button type="button" aria-label="展开恢复页签选项"></button>'+rawIcon('浏览器工具栏-恢复页签组合.svg')+'</div>'+control('more','更多')+'<button class="icon-button avatar-button" aria-label="个人中心">'+rawIcon('浏览器工具栏-用户头像.svg','width:20px;height:20px')+'</button></div></div><div class="bookmarks">'+[['书签栏-手机书签（星标）.png','书签'],['书签栏-手机书签（设备）.png','手机书签'],['书签栏-未命名文件夹.png','未命名文件夹']].map(([file,label])=>'<button class="bookmark">'+image(file)+'<span>'+label+'</span></button>').join('')+'</div></div>';
 }
 function addressMarkup(){return '<label class="address"><span class="address-search">'+icon('search')+'</span><input aria-label="地址栏" placeholder="在此进行搜索，或者输入网址"><button class="address-bookmark" aria-label="收藏此页">'+rawIcon('收藏.svg','width:22px;height:22px')+'</button></label>';}
 function toastIcon(state){return ({"默认": "icon-toast-成功.svg", "信息": "icon-toast-信息提示.svg", "成功": "icon-toast-成功.svg", "警告": "icon-toast-警告.svg", "危险": "icon-toast-危险.svg"})[state] || "icon-toast-成功.svg";}
@@ -209,7 +209,7 @@ function render() {
   // 窗口关闭悬停/按下换反色白图标（Figma 2013:3534/3539），离开恢复黑色母版
   content.querySelectorAll('.window-close').forEach(btn=>{
     const glyph=btn.querySelector('.icon');
-    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261214e)');
+    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261214g)');
     btn.addEventListener('pointerenter',()=>set(true));
     btn.addEventListener('pointerleave',()=>set(false));
   });
