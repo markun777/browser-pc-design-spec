@@ -47,9 +47,9 @@ const icons = {
   back:'浏览器工具栏-后退-16px.svg', forward:'浏览器工具栏-前进-16px.svg', refresh:'浏览器工具栏-刷新.svg', home:'浏览器工具栏-主页.svg',
   minimize:'Windows-窗口控制-最小化.svg', maximize:'Windows-窗口控制-最大化.svg', windowClose:'Windows-窗口控制-关闭.svg', more:'通用操作-更多.svg'
 };
-const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261215a);'+style+'"></span>';
-function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261215a)"></span>'; }
-function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261215a" alt="'+alt+'">'; }
+const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261215b);'+style+'"></span>';
+function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261215b)"></span>'; }
+function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261215b" alt="'+alt+'">'; }
 function button(label, appearance='primary', size='', extra='') { return '<button class="ds-button '+appearance+' '+size+'" '+extra+'>'+label+'</button>'; }
 function group(title, node, body, canvas=false, fileKey='UZ7lBn8owqLzarfDYM1j5Z') {
   const id='g-'+[...title].map(c=>c.charCodeAt(0)).join('');
@@ -157,7 +157,7 @@ const pages = {
     return group('Toast','1985:26024','<div class="row">'+['默认','信息','成功','警告','危险'].map((label,i)=>'<button class="toast" data-toast="'+label+'">'+image(toastIcon(label))+'已经是最新版本</button>').join('')+'</div>');
   },
   dialogs() {
-    return group('确认弹窗','2078:4290','<div class="row">'+[280,320,360,400,440,480,520,560,600,640].map(w=>button('打开 '+w+' px 弹窗','secondary','','data-dialog-width="'+w+'"')).join('')+'</div>')+
+    return group('确认弹窗','2078:4290','<div class="row">'+[320,400,480,560].map(w=>button('打开 '+w+' px 弹窗','secondary','','data-dialog-width="'+w+'"')).join('')+'</div>')+
     group('跟随面板','2291:2836',panel(),true)+
     group('表单内容组合','144:1754','<div class="panel"><div class="dialog-heading"><h2>编辑收藏夹</h2><button class="icon-button" aria-label="关闭">'+icon('close')+'</button></div><label class="form-label"><span>名称</span><input class="field" value="浏览器 PC 规范"></label><div class="form-label folder-field"><span>文件夹</span>'+selectBox(false,true)+'</div><div class="actions">'+button('完成')+button('取消','secondary')+'</div></div>',true,'yW4AKtnztP3p5uvDLMBKYw');
   },
@@ -177,7 +177,7 @@ const pages = {
   },
   icons() {
     const categories = Map.groupBy(iconCatalog, icon => icon.category);
-    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261215a" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
+    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261215b" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
   },
   colors() {
     const colors=source.variables.filter(v=>v.type==='COLOR');
@@ -209,7 +209,7 @@ function render() {
   // 窗口关闭悬停/按下换反色白图标（Figma 2013:3534/3539），离开恢复黑色母版
   content.querySelectorAll('.window-close').forEach(btn=>{
     const glyph=btn.querySelector('.icon');
-    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261215a)');
+    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261215b)');
     btn.addEventListener('pointerenter',()=>set(true));
     btn.addEventListener('pointerleave',()=>set(false));
   });
