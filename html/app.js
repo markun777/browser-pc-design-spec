@@ -146,8 +146,8 @@ const pages = {
     group('分段切换 B · 底部指示线','2909:25390','<div class="row">'+[['网页','图片','视频'],['网页','较长的分类名称','视频']].map(labels=>'<div class="segmented-b">'+labels.map((label,i)=>'<button aria-pressed="'+(i===1)+'">'+label+'</button>').join('')+'</div>').join('')+'</div>');
   },
   menus() {
-    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','menu-add-16px.svg')+menuItem('上传文件或图片','menu-upload-16px.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签栏-打开文件夹.png',true)+menuItem('常用链接','menu-star.svg')+'</div>',true)+
-    group('紧凑菜单 · 32 px / 12 px','1888:4270','<div class="menu">'+menuItem('设计','书签栏-打开文件夹.png',true,true)+menuItem('Figma Design UI Kit','menu-link.svg',false,true)+menuItem('Google','menu-link.svg',false,true)+menuItem('ChatGPT','menu-link.svg',false,true)+'</div>',true)+
+    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','menu-add-16px.svg')+menuItem('上传文件或图片','menu-upload-16px.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','通用-文件夹（侧边栏）.svg',true)+menuItem('常用链接','menu-link.svg')+'</div>',true)+
+    group('紧凑菜单 · 32 px / 12 px','1888:4270','<div class="menu">'+menuItem('设计','通用-文件夹（侧边栏）.svg',true,true)+menuItem('Figma Design UI Kit','menu-link.svg',false,true)+menuItem('Google','menu-link.svg',false,true)+menuItem('ChatGPT','menu-link.svg',false,true)+'</div>',true)+
     group('单选列表','2473:2725','<div class="stack" style="max-width:400px">'+[['合并两份书签（推荐）','合并标题和网址相同的书签。'],['使用这台电脑的书签','使用本机保存的书签。'],['使用当前账号的书签','使用账号中保存的书签。']].map(([h,d],i)=>'<label class="choice"><input class="radio" type="radio" name="bookmark-choice" '+(!i?'checked':'')+'><span><strong>'+h+'</strong><small>'+d+'</small></span><button class="ds-button small text-button choice-action" type="button" tabindex="-1">预览</button></label>').join('')+'</div>');
   },
   settings() {
