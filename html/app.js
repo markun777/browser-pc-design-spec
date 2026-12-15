@@ -47,9 +47,9 @@ const icons = {
   back:'浏览器工具栏-后退-16px.svg', forward:'浏览器工具栏-前进-16px.svg', refresh:'浏览器工具栏-刷新.svg', home:'浏览器工具栏-主页.svg',
   minimize:'Windows-窗口控制-最小化.svg', maximize:'Windows-窗口控制-最大化.svg', windowClose:'Windows-窗口控制-关闭.svg', more:'通用操作-更多.svg'
 };
-const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261215b);'+style+'"></span>';
-function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261215b)"></span>'; }
-function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261215b" alt="'+alt+'">'; }
+const rawIcon=(file,style='')=>'<span aria-hidden="true" class="icon" style="--icon:url(assets/'+file+'?v=20261215i);'+style+'"></span>';
+function icon(name) { return '<span aria-hidden="true" class="icon" data-icon="'+name+'" style="--icon:url(assets/'+icons[name]+'?v=20261215i)"></span>'; }
+function image(file, alt='') { return '<img class="asset" src="assets/'+file+'?v=20261215i" alt="'+alt+'">'; }
 function button(label, appearance='primary', size='', extra='') { return '<button class="ds-button '+appearance+' '+size+'" '+extra+'>'+label+'</button>'; }
 function group(title, node, body, canvas=false, fileKey='UZ7lBn8owqLzarfDYM1j5Z') {
   const id='g-'+[...title].map(c=>c.charCodeAt(0)).join('');
@@ -146,7 +146,7 @@ const pages = {
     group('分段切换 B · 底部指示线','2909:25390','<div class="row">'+[['网页','图片','视频'],['网页','较长的分类名称','视频']].map(labels=>'<div class="segmented-b">'+labels.map((label,i)=>'<button aria-pressed="'+(i===1)+'">'+label+'</button>').join('')+'</div>').join('')+'</div>');
   },
   menus() {
-    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','浏览器工具栏-新建页签-16px.svg')+menuItem('上传文件或图片','menu-upload-16px.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签栏-打开文件夹.png',true)+menuItem('常用链接','menu-link.svg')+'</div>',true)+
+    return group('默认菜单 · 36 px / 14 px','1888:4270','<div class="menu">'+menuItem('添加标签页','书签操作-书签栏样式.svg')+menuItem('上传文件或图片','menu-upload-16px.svg')+'<hr class="separator"><div class="group-label">收藏夹</div>'+menuItem('设计资源','书签栏-打开文件夹.png',true)+menuItem('常用链接','menu-link.svg')+'</div>',true)+
     group('紧凑菜单 · 32 px / 12 px','1888:4270','<div class="menu">'+menuItem('设计','书签栏-打开文件夹.png',true,true)+menuItem('Figma Design UI Kit','menu-link.svg',false,true)+menuItem('Google','menu-link.svg',false,true)+menuItem('ChatGPT','menu-link.svg',false,true)+'</div>',true)+
     group('单选列表','2473:2725','<div class="stack" style="max-width:400px">'+[['合并两份书签（推荐）','合并标题和网址相同的书签。'],['使用这台电脑的书签','使用本机保存的书签。'],['使用当前账号的书签','使用账号中保存的书签。']].map(([h,d],i)=>'<label class="choice"><input class="radio" type="radio" name="bookmark-choice" '+(!i?'checked':'')+'><span><strong>'+h+'</strong><small>'+d+'</small></span><button class="ds-button small text-button choice-action" type="button" tabindex="-1">预览</button></label>').join('')+'</div>');
   },
@@ -177,7 +177,7 @@ const pages = {
   },
   icons() {
     const categories = Map.groupBy(iconCatalog, icon => icon.category);
-    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261215b" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
+    return [...categories].map(([category, icons]) => group(category,'1:3','<div class="asset-grid">'+icons.map(({name,file,node})=>'<div class="asset-cell"><div class="asset-preview"><img decoding="async" src="assets/'+encodeURIComponent(file)+'?v=20261215i" alt=""></div><div class="asset-details"><span>'+name+'</span><small>'+file+'</small><a href="https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id='+node.replace(':','-')+'" target="_blank" rel="noreferrer">来源 ↗</a></div></div>').join('')+'</div>')).join('');
   },
   colors() {
     const colors=source.variables.filter(v=>v.type==='COLOR');
@@ -209,7 +209,7 @@ function render() {
   // 窗口关闭悬停/按下换反色白图标（Figma 2013:3534/3539），离开恢复黑色母版
   content.querySelectorAll('.window-close').forEach(btn=>{
     const glyph=btn.querySelector('.icon');
-    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261215b)');
+    const set=on=>glyph.style.setProperty('--icon','url(assets/'+(on?'Windows-窗口控制-关闭（反色）.svg':icons.windowClose)+'?v=20261215i)');
     btn.addEventListener('pointerenter',()=>set(true));
     btn.addEventListener('pointerleave',()=>set(false));
   });
