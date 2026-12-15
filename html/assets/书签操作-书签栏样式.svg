@@ -1,6 +1,3 @@
 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g stroke="#18181B" stroke-width="2">
-<rect x="3" y="3" width="18" height="18" rx="1"/>
-<path d="M3 10H21"/>
-</g>
+<path d="M21 2C22.1046 2 23 2.89543 23 4V20C23 21.1046 22.1046 22 21 22H3C1.89543 22 1 21.1046 1 20V4C1 2.89543 1.89543 2 3 2H21ZM3 10V20H21V10H3ZM3 8H21V4H3V8Z" fill="#18181B"/>
 </svg>
