@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>联想浏览器 AI 助手 · 首页</title>
+  <title>Browser Bot · 首页</title>
   <style>@font-face {
   font-family: 'HY Home';
   src: local('HYQiHei 60S'), local('HYQiHei_60S');
@@ -22,6 +22,7 @@
 :root {
   font: 14px/1.5 'HY Home', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', sans-serif;
   color: #18181b;
+  --text-primary: #18181b;
   --text-secondary: #6b6f7a;
   --text-weak: #a9abb3;
   --line: #0000001f;
@@ -88,7 +89,7 @@ img { display: block; flex: none; }
   padding: 0 8px;
   gap: 8px;
   border-radius: 12px;
-  color: var(--text-secondary);
+  color: var(--text-primary);
 }
 .history-item span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .workspace.rail-closed .history-rail { flex-basis: 60px; padding-inline: 16px; }
@@ -237,7 +238,7 @@ img { display: block; flex: none; }
       <div class="rail-header">
         <div class="brand">
           <img data-icon="bot" width="24" height="24" alt="">
-          <span>联想浏览器AI助手</span>
+          <span>Browser Bot</span>
         </div>
         <button id="toggle-rail" type="button" class="icon-button rail-toggle" aria-label="收起任务栏" aria-expanded="true" aria-controls="history">
           <img data-icon="fold" width="16" height="16" alt="">
