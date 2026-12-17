@@ -75,6 +75,7 @@ Figma 图标页在 12-11 之后又发布多轮（12-14 当天 7 次组件发布�
 - [浏览器 PC 规范](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=1-2)
 - [弹窗与浮层](https://www.figma.com/design/UZ7lBn8owqLzarfDYM1j5Z?node-id=2206-7927)
 - [11 月版 · 书签项目](https://www.figma.com/design/yW4AKtnztP3p5uvDLMBKYw?node-id=90-8896)
+- [颜色规范](COLOR.md)
 - [维护上下文](CONTEXT.md)
 - [跨平台维护流程](AGENTS.md)
 - [IconPark 图标来源和许可证](icons/iconpark/README.md)

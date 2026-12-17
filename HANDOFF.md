@@ -1,5 +1,17 @@
 # HTML 组件库维护交接 · 2026-12-17
 
+## 2026-12-17：新增浅深颜色规范
+
+- 新增 `COLOR.md`：按 `html/tokens.json` 生成，覆盖 58 个颜色变量的 Light / Dark 映射，按背景层级、文字·图标、边框、交互、半透明填充、浏览器框架、主题色、状态色和阴影分组，并补充组件语义速查与使用约束。
+- 记录 3 处明暗别名：输入框聚焦→主题蓝、桌面提醒底板（深色）→菜单/弹窗/工具栏、活动表面（深色）→卡片与次要按钮；已在 README 的规范入口添加颜色规范链接。
+- 未改 Figma 变量和 HTML 颜色实现；规范源以 Figma 为准，后续变量变更需同步 `tokens.json`、`COLOR.md` 与 `#colors` 页面。
+
+## 2026-12-17：assistant-ui Markdown 预览 output 动画
+
+- assistant-ui 默认：collapsible 用 `collapsible-down/up`，200ms、`cubic-bezier(0.32,0.72,0,1)`，关闭保留终态并遵循 reduced-motion；消息/思考入口用 `fade-in slide-in-from-bottom-1`（消息 150ms、思考 300ms）。Request/Result 输出卡片本身没有独立的默认出现动画。
+- 本地预览补齐：活动区、分组 tool-call、单个 output 的展开/收起统一用 200ms 高度过程动画；展开态保持 `height:auto`，嵌套 output 展开/收起时外层同步重排。关闭前捕获当前高度，解决 Radix 关闭时清空测量变量导致瞬间收起的问题。
+- output 卡片及动态 activity 行补充 150ms 淡入 + 4px 上移；`prefers-reduced-motion: reduce` 下关闭动画。实测展开、收起、嵌套联动、重播新增行、动画中途反向切换均正常；侧栏宽度下 activity 312px、output 卡片 271px，无横向裁切；无脚本错误。
+
 ## 2026-12-17：assistant-ui Markdown 预览工具调用区修正
 
 - 问题：嵌套 tool-call 展开后 Request/Result 卡片被裁切（外层 collapsible-content 的内联高度停留在折叠前 66px），工具行 22px 高、行距偏挤。
