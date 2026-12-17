@@ -5,6 +5,7 @@
 - 问题：嵌套 tool-call 展开后 Request/Result 卡片被裁切（外层 collapsible-content 的内联高度停留在折叠前 66px），工具行 22px 高、行距偏挤。
 - 修正（仅 HTML 预览文件内联 CSS）：所有打开的 tool-call collapsible-content 设为 height:auto；工具行 min-height 28px、内部文案 line-height 20px；同级 tool-call 之间 margin-top 4px。
 - 验证：正常宽度与「侧栏宽度」窄模式展开两层 tool-call，外层高度=scrollHeight（265/285），Request/Result 完整可见，无横向裁切；截图 `output/review/aui-toolcall-fixed.png`、`aui-toolcall-fixed-narrow.png`。用户同文件内已有的 chevron 悬停显示与工具分组逻辑改动保留。
+- 后续设计模式微调（2026-12-17）：thinking-indicator 行图标与文案间距 `gap-2.5`→`gap-2`，去掉 `leading-tight`，文案类改为 `relative inline-block min-w-0 truncate duration-300`；已随本次提交入库。
 
 ## 本轮完成（2026-12-15 第二轮）：全量并入旗黑、取消 80S
 
