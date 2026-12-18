@@ -1144,10 +1144,24 @@ button { color:inherit; font:inherit; cursor:pointer; }
 :is(#approvals,#inline-approval) button[data-slot=approval-card-always-allow]{order:-1;margin-right:auto}
 :is(#approvals,#inline-approval) button[data-slot=approval-card-allow-once]{background:#2463eb;color:white;border-color:transparent}
 :is(#approvals,#inline-approval) button:hover{filter:brightness(.94)}
-#inline-approval{margin-top:4px} #inline-approval .approval button{padding:0 12px;font-size:14px}</style></head>
+#inline-approval{margin-top:4px} #inline-approval .approval button{padding:0 12px;font-size:14px}</style><style>
+#approvals .sample h2{font-size:13px;color:#6b707c;font-weight:500;margin:0 0 8px}
+#approvals .sample+.sample{border-top:1px solid var(--border);padding-top:24px}
+#approvals .choices fieldset{display:grid;gap:8px;min-width:0;border:0;padding:0;margin:0}
+#approvals .choices legend{width:100%;font-size:15px;line-height:24px;font-weight:500;padding:0;margin-bottom:12px}
+#approvals .choices small{float:right;color:#6b707c;font-size:13px;font-weight:400}
+#approvals .choices label{display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:8px;padding:10px 12px;cursor:pointer;font-size:14px;line-height:20px}
+#approvals .choices label:hover{background:#f6f7f9}
+#approvals .choices label:has(:checked){background:#2463eb0d;border-color:#2463eb4d}
+#approvals .choices input{width:16px;height:16px;margin:0;accent-color:#2463eb}
+#approvals .choices button.choice-primary{background:#2463eb;color:white;border-color:transparent}
+#approvals .choices button:disabled{opacity:.35;cursor:default}
+#approvals .choices strong{font-size:14px;color:#6b707c;font-weight:400}
+#approvals{grid-template-columns:minmax(0,1fr)}
+</style></head>
 <body>
 <main>
-  <header><h1>assistant-ui Markdown 样式预览</h1><div class="controls"><button id="approval-toggle" class="mode">授权与确认</button><button type="button" id="replay-thinking" class="mode">重播思考与回答</button><button type="button" id="mode" class="mode" aria-pressed="false">侧栏宽度</button></div></header>
+  <header><h1>assistant-ui Markdown 样式预览</h1><div class="controls"><button id="approval-toggle" class="mode">用户交互反馈</button><button type="button" id="replay-thinking" class="mode">重播思考与回答</button><button type="button" id="mode" class="mode" aria-pressed="false">侧栏宽度</button></div></header>
   <section id="preview" class="preview" aria-label="对话预览">
     <div id="approvals"></div><article class="user-message" aria-label="用户消息">
       <p>帮我规划元旦 3 天的东京迪士尼旅游攻略。</p>
@@ -1420,13 +1434,19 @@ for(const steps of groups){
  const content=grouped?(0,eo.jsx)(eh,{icon:first.icon,label,activeLabel:current.activeLabel,running,items:steps.map(renderCall),open:f[id]??false,onOpenChange:value=>d(prev=>({...prev,[id]:value}))}):renderCall(first);
  s.push({id,kind:"tool",label:running?current.activeLabel:label,content});
 }
-const activity=(0,eo.jsx)(WL,{status:n?"running":"complete",statusLabel:n?"\u6B63\u5728\u601D\u8003":"\u7528\u65F6",durationLabel:n?void 0:ah(e),runningIndicator:waiting?eo.jsx("span",{className:"text-muted-foreground text-sm",children:"等待授权"}):(0,eo.jsx)($L,{label:"\u6B63\u5728\u601D\u8003",elapsed:ah(e)}),entries:s,open:u,onOpenChange:o});
+const taskLabel=waiting?"等待授权访问官网":
+ denied?"正在整理备选行程":
+ gate==="before"?"正在规划元旦三天的行程":
+ gd.find(step=>step.at<=e&&e<step.end)?.activeLabel??"正在整理行程";
+const activity=eo.jsx(WL,{status:n?"running":"complete",statusLabel:n?taskLabel:"用时",durationLabel:n?undefined:ah(e),
+ runningIndicator:waiting?eo.jsx("span",{className:"text-muted-foreground text-sm",children:taskLabel}):eo.jsx($L,{label:taskLabel}),
+ entries:s,open:u,onOpenChange:o});
 return eo.jsxs(Ya.Fragment,{children:[activity,waiting&&eo.jsx("div",{id:"inline-approval",children:eo.jsx(InlineCard,{
  state:"request",icon:false,title:"允许浏览器助手访问此网站？",
  subtitle:eo.jsx("a",{href:"https://www.tokyodisneyresort.jp/",target:"_blank",rel:"noopener",children:"www.tokyodisneyresort.jp"}),
  description:"演示模式，不会实际授权。",denyLabel:"拒绝",allowOnceLabel:"允许一次",alwaysAllowLabel:"始终允许",
  onDeny:()=>decide("denied"),onAllowOnce:()=>decide("once"),onAlwaysAllow:()=>decide("allowed")
-})}),denied&&eo.jsx("p",{role:"status",children:n?"已跳过官网查询，正在整理建议…":"未访问官网，无法核实票价和营业时间。建议前两天各游玩一个园区，第三天留作返程缓冲。"})]})
+})}),denied&&eo.jsx("p",{role:"status",children:n?"已跳过官网查询。":"未访问官网，无法核实票价和营业时间。建议前两天各游玩一个园区，第三天留作返程缓冲。"})]})
 }
 // assistant-ui Approval Card · standalone demo
 (() => {
@@ -1604,16 +1624,40 @@ return eo.jsxs(Ya.Fragment,{children:[activity,waiting&&eo.jsx("div",{id:"inline
       }
     ));
   }
-  function Examples() {
-    const [key, reset] = React.useState(0);
-    return /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "demo-note" }, "\u4EA4\u4E92\u6F14\u793A \xB7 \u4E0D\u4F1A\u5B9E\u9645\u6388\u6743\u6216\u4FEE\u6539\u4E66\u7B7E", /* @__PURE__ */ React.createElement("button", { className: "mode", onClick: () => reset(key + 1) }, "\u91CD\u7F6E")), /* @__PURE__ */ React.createElement(Example, { key: "site" + key, site: true }), /* @__PURE__ */ React.createElement(Example, { key: "save" + key }));
+  const h=React.createElement;
+  const questions=[
+    ["这次更想怎么玩？","热门项目优先","轻松游园","演出和拍照优先"],
+    ["每天计划几点入园？","开园前排队","上午 10 点左右","午后入园"],
+    ["愿意购买优先通行吗？","不额外付费","只买一项","按排队时间决定"]
+  ];
+  function Choices({multi=false}){
+    const [index,move]=React.useState(0),[answers,update]=React.useState([]),[done,finish]=React.useState(false);
+    const steps=multi?questions.slice(1):questions.slice(0,1);
+    const [prompt,...options]=steps[index];
+    const action=(text,fn,primary=false,disabled=false)=>h("button",{type:"button",onClick:fn,disabled,className:primary?"choice-primary":""},text);
+    return h("div",null,
+      h("p",{className:"context"},multi?"再确认两项安排，我就能排出每天的路线。":"三天时间有限，我可以按你的偏好安排游园顺序。"),
+      h("div",{className:"approval choices"},
+        done?h("section",{role:"status"},h("strong",null,"已选择"),h("p",null,answers.join(" · "))):
+        h("fieldset",{key:index},h("legend",null,prompt,multi&&h("small",null,(index+1)+" / "+steps.length)),
+          options.map(value=>h("label",{key:value},h("input",{type:"radio",name:multi?"schedule":"preference",checked:answers[index]===value,onChange:()=>{const next=answers.slice();next[index]=value;update(next)}}),value))),
+        h("div",null,done?action("重新选择",()=>{move(0);finish(false)}):
+          h(React.Fragment,null,index>0&&action("上一步",()=>move(index-1)),
+            action(index+1<steps.length?"下一步":"确认选择",()=>index+1<steps.length?move(index+1):finish(true),true,!answers[index])))))
+  }
+  function Examples(){
+    const [key,reset]=React.useState(0);
+    const samples=[["授权请求",Example,{site:true}],["操作确认",Example,{}],["选项选择",Choices,{}],["多步问询",Choices,{multi:true}]];
+    return h(React.Fragment,null,
+      h("div",{className:"demo-note"},"交互演示 · 不会实际授权或修改书签",h("button",{className:"mode",onClick:()=>reset(key+1)},"全部重置")),
+      samples.map(([name,Component,props])=>h("section",{key:name+key,className:"sample"},h("h2",null,name),h(Component,props))))
   }
   th.createRoot(document.getElementById("approvals")).render(/* @__PURE__ */ React.createElement(Examples, null));
   const toggle = document.getElementById("approval-toggle");
   function sync() {
     const show = location.hash === "#approvals";
     document.getElementById("preview").classList.toggle("show-approval", show);
-    toggle.textContent = show ? "\u8FD4\u56DE\u6B63\u6587" : "\u6388\u6743\u4E0E\u786E\u8BA4";
+    toggle.textContent = show ? "\u8FD4\u56DE\u6B63\u6587" : "用户交互反馈";
   }
   toggle.onclick = () => location.hash = location.hash === "#approvals" ? "" : "approvals";
   document.getElementById("replay-thinking").addEventListener("click", () => {
