@@ -1,5 +1,12 @@
 # HTML 组件库维护交接 · 2026-12-17
 
+## 2026-12-17：修复中性文字变量在图标上不可用
+
+- 现象：图标填色弹窗里「文字·图标/主要、次要、辅助」可用，但「中性文字主要」「中性文字次要」不出现，「中性文字辅助」却出现。
+- 原因：变量作用域不一致。`中性文字主要`（VariableID:1966:3315）与 `中性文字次要`（1966:3316）scopes 仅 `TEXT_FILL`，而其他文字/图标变量均为 `SHAPE_FILL`+`TEXT_FILL`+`STROKE_COLOR`，`中性文字辅助`（2356:49764）为 `ALL_SCOPES`。
+- 修正（已写入 Figma）：两项 scopes 扩为 `SHAPE_FILL`、`TEXT_FILL`、`STROKE_COLOR`，与「主要／次要／辅助」一致。回读确认三项中性文字变量均可用于图标填充；图标母版现有绑定（236 处主要、1 处弱图标等）未受影响。
+- COLOR.md 已补充图标着色作用域说明；HTML 颜色页从 `tokens.json` 读取名称/色值，作用域变更无需改 tokens.json。
+
 ## 2026-12-17：新增浅深颜色规范
 
 - 新增 `COLOR.md`：按 `html/tokens.json` 生成，覆盖 58 个颜色变量的 Light / Dark 映射，按背景层级、文字·图标、边框、交互、半透明填充、浏览器框架、主题色、状态色和阴影分组，并补充组件语义速查与使用约束。
@@ -11,6 +18,15 @@
 - assistant-ui 默认：collapsible 用 `collapsible-down/up`，200ms、`cubic-bezier(0.32,0.72,0,1)`，关闭保留终态并遵循 reduced-motion；消息/思考入口用 `fade-in slide-in-from-bottom-1`（消息 150ms、思考 300ms）。Request/Result 输出卡片本身没有独立的默认出现动画。
 - 本地预览补齐：活动区、分组 tool-call、单个 output 的展开/收起统一用 200ms 高度过程动画；展开态保持 `height:auto`，嵌套 output 展开/收起时外层同步重排。关闭前捕获当前高度，解决 Radix 关闭时清空测量变量导致瞬间收起的问题。
 - output 卡片及动态 activity 行补充 150ms 淡入 + 4px 上移；`prefers-reduced-motion: reduce` 下关闭动画。实测展开、收起、嵌套联动、重播新增行、动画中途反向切换均正常；侧栏宽度下 activity 312px、output 卡片 271px，无横向裁切；无脚本错误。
+
+## 2026-12-17：Figma 单色图标合并为 Union + 可改线粗备份
+
+- 按用户样板「单色/关闭」的结构，对图标页全部 64 个「单色/」母版批量合并：容器内保留两层——`Union`（单个 VECTOR，描边转填充后的合并轮廓，颜色仍绑原变量）＋`备份`（原始描边布尔/组，子层 strokeWeight 可调线粗）。
+- 60 个含描边的母版生成「Union + 备份」；4 个纯填充母版（更多、下拉箭头、用户头像、无痕模式实心）本无描边，仅 flatten 成单个 Union VECTOR，不造备份。
+- 方法：Plugin API `use_figma`，clone 源布尔/组→原名改「备份」→`figma.flatten([clone])` 得单 VECTOR 命名「Union」。散层母版先 `figma.group` 再同流程。母版节点 ID 不变，实例绑定保留。
+- 途中 3 个失败（暂停/无痕模式/还原窗口）因母版含隐藏旧 Frame，改取第一个**可见** FRAME 后重试成功；「全屏」因试点重复跑产生嵌套备份，已提升内层真备份清理。
+- 验证：64/64 均含 Union VECTOR；60 备份均含可编辑描边；4 纯填充无备份符合预期。抽样截图（暂停/历史/更多/还原窗口）形状正确；试点「全屏」合并前后截图像素一致。
+- 连接：旧 token 过期，重新走手动 OAuth（PKCE，scope 仅 mcp:connect）直连 mcp.figma.com；REST images 仍需 file_content:read 不可用，导出/写入均走 use_figma。openaiDeveloperDocs MCP 403 与本任务无关。
 
 ## 2026-12-17：assistant-ui Markdown 预览工具调用区修正
 
