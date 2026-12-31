@@ -1,6 +1,6 @@
 const source = await fetch('tokens.json?v=20261209-border-rename').then(r => r.json());
 const assets = await fetch('assets.json?v=20261202-icon-catalog').then(r => r.json());
-const iconCatalog = await fetch('icon-catalog.json?v=20261214-six-sections').then(r => r.json());
+const iconCatalog = await fetch('icon-catalog.json?v=20261231-restore-icons').then(r => r.json());
 const byId = new Map(source.variables.map(v => [v.id, v]));
 const byName = new Map(source.variables.map(v => [v.name, v]));
 const colorCollection = source.collections.find(c => c.name.includes('Browser Variable'));
